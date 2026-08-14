@@ -2,10 +2,18 @@ import re
 
 
 class Clean:
-    def __init__(self, text):
-        self.text = text
+    def __init__(self, text, exclude_first, exclude_last):
+        return text
+        #self.text = text
+        #self.exclude_first = exclude_first
+        #self.exclude_last = exclude_last
 
-    def remove_hyphenation(self):
+    def exclude(self):
+        lines = lines[self.exclude_first:]
+        if self.exclude_last:
+            lines = lines[:-self.exclude_last]
+
+    def remove_hyphenation(self):#deprecated
         self.text = self.text.replace("\u00ad", "")
 
         self.text = re.sub(
@@ -25,5 +33,8 @@ class Clean:
             " ",
             self.text
         )
+
+        
+        lines = self.text.splitlines()
 
         return self.text

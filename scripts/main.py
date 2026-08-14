@@ -1,7 +1,9 @@
 from pdf_parser import TextExtractor
 from pathlib import Path
 import json
+from os import path
 
+### add .venv file to have .toml dependencies instead of global
 '''
 modules/
     text.py
@@ -16,33 +18,33 @@ def get_input_file():
 
 def get_output_file():
     filename = input('output file name: ').strip()
-    return Path("data/raw_json") / f"{filename}.json"
+    basename, _ = path.splitext(filename)
+    return basename + ".json"
+    #return Path("data/raw_json") / f"{filename}.json"
     
 def exclude_limits():
     exclude_first = int(input('exclude first x lines: '))
     exclude_last = int(input('exclude last x lines: '))
     return exclude_first, exclude_last    
 
-def save_json(data, out_file):
+def save_json(data, out_file, file_path=None):
     out_file.parent.mkdir(parents=True, exist_ok=True)
     with open(out_file, "w", encoding = "utf-8") as f:
         json.dump(data, f, indent=4, ensure_ascii=0)
+    if file_path is not None:
+        print(f"Loaded file: {file_path}\nSaved to: {out_file.resolve()}\n")
 
 def main():
     file_path = get_input_file()
-    out_file = get_output_file()
+    out_filename = get_output_file()
 
     exclude_first, exclude_last = exclude_limits()
     
-    data = TextExtractor(
-        file_path,
-        exclude_first,
-        exclude_last
+    raw_data = TextExtractor(
+        file_path
     ).extract()
 
-    save_json(data, out_file)
-    
-    print(f"Loaded file: {file_path}\nSaved to: {out_file.resolve()}\n")
+    save_json(raw_data, Path("data/raw_json/") / out_filename, file_path)
 
 if __name__ == "__main__":
     main()
