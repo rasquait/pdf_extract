@@ -1,5 +1,5 @@
-from pdf_parser import TextExtractor
-from pdf_parser import Clean
+from pdf_parser import extract_pdf
+from pdf_parser import clean_text
 from pathlib import Path
 import json
 from os import path
@@ -9,7 +9,8 @@ from os import path
 modules/
     text.py
     cleaner.py### "blocks" instead of "text", then sort the position
-    images.py
+    images.py - extract raw binary data directly from raw dictionary block and save to asset folder
+    handle hyperlinks and citations
     tables.py
     references.py
     chunking.py??
@@ -42,13 +43,10 @@ def main():
 
     upper_limit, lower_limit = exclude_limits()
     
-    raw_data = TextExtractor(
-        Path(raw_paper_file_path)
-    ).extract()
-
+    raw_data = extract_pdf(Path(raw_paper_file_path))
     save_json(raw_data, Path("data/raw_json/") / out_filename, raw_paper_file_path)
 
-    clean_data = Clean(Path("data/raw_json") / out_filename, upper_limit, lower_limit).clean_data()
+    clean_data = clean_text(raw_data, upper_limit, lower_limit)
     save_json(clean_data, Path("data/processed") / out_filename, raw_paper_file_path)
 
 if __name__ == "__main__":

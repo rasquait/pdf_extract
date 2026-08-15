@@ -1,0 +1,1910 @@
+Full file name:
+output file name: upper y limit: lower y limit: Loaded file: C:\Users\User\Documents\Python\pdf_extract\data\raw_papers\Anchor\evtrack-transparent-reporting-and-centralizing-knowledge-in-extr-2017.pdf
+Saved to: C:\Users\User\Documents\Python\pdf_extract\data\raw_json\dict_test5.json
+
+Loaded file: C:\Users\User\Documents\Python\pdf_extract\data\raw_papers\Anchor\evtrack-transparent-reporting-and-centralizing-knowledge-in-extr-2017.pdf
+Saved to: C:\Users\User\Documents\Python\pdf_extract\data\processed\dict_test5.json
+
+         1546031 function calls (740295 primitive calls) in 3.945 seconds
+
+   Ordered by: cumulative time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     42/1    0.001    0.000    3.945    3.945 {built-in method builtins.exec}
+        1    0.000    0.000    3.945    3.945 main.py:1(<module>)
+        1    0.000    0.000    3.838    3.838 main.py:40(main)
+        4    3.422    0.855    3.422    0.856 {built-in method builtins.input}
+        1    0.000    0.000    1.386    1.386 main.py:18(get_input_file)
+        1    0.000    0.000    1.365    1.365 main.py:28(exclude_limits)
+        1    0.000    0.000    0.672    0.672 main.py:21(get_output_file)
+        2    0.000    0.000    0.328    0.164 main.py:33(save_json)
+        2    0.035    0.018    0.325    0.163 __init__.py:120(dump)
+        8    0.003    0.000    0.300    0.038 __init__.py:1(<module>)
+   122712    0.021    0.000    0.259    0.000 encoder.py:414(_iterencode)
+570396/122712    0.112    0.000    0.238    0.000 encoder.py:334(_iterencode_dict)
+480046/122584    0.096    0.000    0.217    0.000 encoder.py:278(_iterencode_list)
+     59/3    0.000    0.000    0.108    0.036 <frozen importlib._bootstrap>:1349(_find_and_load)
+     59/3    0.000    0.000    0.108    0.036 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+     52/3    0.000    0.000    0.107    0.036 <frozen importlib._bootstrap>:911(_load_unlocked)
+     39/3    0.000    0.000    0.106    0.035 <frozen importlib._bootstrap_external>:1016(exec_module)
+    125/6    0.001    0.000    0.104    0.017 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+        1    0.000    0.000    0.095    0.095 text.py:1(<module>)
+        1    0.000    0.000    0.083    0.083 text.py:49(extract_pdf)
+        1    0.000    0.000    0.081    0.081 text.py:23(_extract_content)
+       10    0.000    0.000    0.079    0.008 __init__.py:12186(get_text)
+       10    0.000    0.000    0.079    0.008 utils.py:459(get_text)
+       10    0.000    0.000    0.068    0.007 __init__.py:12201(get_textpage)
+       10    0.000    0.000    0.067    0.007 __init__.py:10006(_get_textpage)
+       10    0.000    0.000    0.067    0.007 extra.py:194(page_get_textpage)
+       10    0.067    0.007    0.067    0.007 {built-in method pymupdf._extra.page_get_textpage}
+    30/25    0.000    0.000    0.056    0.002 <frozen importlib._bootstrap>:1390(_handle_fromlist)
+      9/6    0.000    0.000    0.056    0.009 {built-in method builtins.__import__}
+       39    0.000    0.000    0.049    0.001 <frozen importlib._bootstrap_external>:1089(get_code)
+   122710    0.031    0.000    0.031    0.000 {method 'write' of '_io.TextIOWrapper' objects}
+       38    0.004    0.000    0.023    0.001 <frozen importlib._bootstrap_external>:778(_compile_bytecode)
+        1    0.003    0.003    0.023    0.023 mupdf.py:1(<module>)
+        5    0.000    0.000    0.021    0.004 utils.py:48(get_text_blocks)
+       40    0.000    0.000    0.019    0.000 <frozen importlib._bootstrap_external>:1210(get_data)
+       38    0.019    0.000    0.019    0.000 {built-in method marshal.loads}
+       59    0.000    0.000    0.016    0.000 <frozen importlib._bootstrap>:1240(_find_spec)
+       50    0.000    0.000    0.015    0.000 <frozen importlib._bootstrap_external>:1547(find_spec)
+       50    0.000    0.000    0.015    0.000 <frozen importlib._bootstrap_external>:1518(_get_spec)
+   140729    0.014    0.000    0.014    0.000 {built-in method builtins.isinstance}
+       40    0.014    0.000    0.014    0.000 {built-in method _io.open_code}
+       52    0.000    0.000    0.014    0.000 <frozen importlib._bootstrap>:806(module_from_spec)
+      180    0.001    0.000    0.014    0.000 <frozen importlib._bootstrap_external>:1620(find_spec)
+        4    0.000    0.000    0.012    0.003 <frozen importlib._bootstrap_external>:1314(create_module)
+        4    0.012    0.003    0.012    0.003 {built-in method _imp.create_dynamic}
+    19325    0.011    0.000    0.011    0.000 encoder.py:224(floatstr)
+  689/688    0.006    0.000    0.010    0.000 {built-in method builtins.__build_class__}
+        5    0.000    0.000    0.009    0.002 __init__.py:16513(extractDICT)
+        5    0.000    0.000    0.009    0.002 __init__.py:16456(_textpage_dict)
+        5    0.000    0.000    0.009    0.002 __init__.py:16453(_getNewBlockList)
+        5    0.000    0.000    0.009    0.002 __init__.py:20808(JM_make_textpage_dict)
+        5    0.003    0.001    0.009    0.002 extra.py:200(JM_make_textpage_dict)
+        1    0.000    0.000    0.009    0.009 tarfile.py:1(<module>)
+      296    0.000    0.000    0.008    0.000 <frozen importlib._bootstrap_external>:145(_path_stat)
+      299    0.008    0.000    0.008    0.000 {built-in method nt.stat}
+        5    0.006    0.001    0.006    0.001 {built-in method pymupdf._extra.JM_make_textpage_dict}
+        1    0.000    0.000    0.005    0.005 shutil.py:1(<module>)
+        1    0.001    0.001    0.005    0.005 clean.py:70(clean_text)
+        1    0.000    0.000    0.005    0.005 table.py:1(<module>)
+      897    0.003    0.000    0.005    0.000 <frozen importlib._bootstrap_external>:101(_path_join)
+       40    0.005    0.000    0.005    0.000 {method 'read' of '_io.BufferedReader' objects}
+        1    0.000    0.000    0.004    0.004 extra.py:1(<module>)
+    26125    0.004    0.000    0.004    0.000 {built-in method _json.encode_basestring}
+        1    0.000    0.000    0.003    0.003 <frozen importlib._bootstrap_external>:1234(_cache_bytecode)
+        1    0.000    0.000    0.003    0.003 <frozen importlib._bootstrap_external>:1239(set_data)
+        1    0.000    0.000    0.003    0.003 <frozen importlib._bootstrap_external>:200(_write_atomic)
+        1    0.003    0.003    0.003    0.003 {built-in method nt.replace}
+        1    0.001    0.001    0.003    0.003 clean.py:58(_get_body_size)
+       11    0.000    0.000    0.002    0.000 __init__.py:287(compile)
+       11    0.000    0.000    0.002    0.000 __init__.py:330(_compile)
+        2    0.000    0.000    0.002    0.001 glob.py:1(<module>)
+       11    0.000    0.000    0.002    0.000 _compiler.py:738(compile)
+        1    0.000    0.000    0.002    0.002 bz2.py:1(<module>)
+        1    0.000    0.000    0.002    0.002 _local.py:1(<module>)
+       68    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap_external>:155(_path_is_mode_type)
+        1    0.000    0.000    0.002    0.002 __init__.py:619(most_common)
+       59    0.000    0.000    0.002    0.000 <frozen importlib._bootstrap_external>:164(_path_isfile)
+        5    0.000    0.000    0.002    0.000 __init__.py:16461(extractBLOCKS)
+        5    0.000    0.000    0.001    0.000 extra.py:188(extractBLOCKS)
+        5    0.001    0.000    0.001    0.000 {built-in method pymupdf._extra.extractBLOCKS}
+        1    0.000    0.000    0.001    0.001 decoder.py:1(<module>)
+        1    0.000    0.000    0.001    0.001 __init__.py:2900(__init__)
+       11    0.000    0.000    0.001    0.000 _parser.py:970(parse)
+        1    0.000    0.000    0.001    0.001 dataclasses.py:1277(dataclass)
+        1    0.000    0.000    0.001    0.001 dataclasses.py:1294(wrap)
+        1    0.000    0.000    0.001    0.001 dataclasses.py:929(_process_class)
+        1    0.000    0.000    0.001    0.001 traceback.py:1(<module>)
+       78    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:509(cache_from_source)
+    29/11    0.000    0.000    0.001    0.000 _parser.py:451(_parse_sub)
+     8568    0.001    0.000    0.001    0.000 {built-in method builtins.id}
+       59    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:416(__enter__)
+       52    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:733(_init_module_attrs)
+       82    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:304(acquire)
+    10172    0.001    0.000    0.001    0.000 {method 'startswith' of 'str' objects}
+    36/11    0.000    0.000    0.001    0.000 _parser.py:511(_parse)
+        1    0.000    0.000    0.001    0.001 fnmatch.py:1(<module>)
+        4    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1322(exec_module)
+        4    0.001    0.000    0.001    0.000 {built-in method _imp.exec_dynamic}
+       43    0.001    0.000    0.001    0.000 {method '__exit__' of '_io._IOBase' objects}
+      211    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1496(_path_importer_cache)
+        1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap>:1171(exec_module)
+        1    0.000    0.000    0.001    0.001 <frozen posixpath>:1(<module>)
+        8    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1483(_path_hooks)
+       39    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1229(path_stats)
+        2    0.001    0.000    0.001    0.000 {built-in method _io.open}
+       82    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:632(cached)
+       43    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:638(_get_cached)
+        5    0.000    0.000    0.001    0.000 text.py:4(_extract_links)
+        1    0.000    0.000    0.001    0.001 lzma.py:1(<module>)
+      611    0.000    0.000    0.001    0.000 mupdf.py:44535(__init__)
+       11    0.000    0.000    0.001    0.000 _compiler.py:571(_code)
+        1    0.000    0.000    0.001    0.001 utils.py:1(<module>)
+        5    0.000    0.000    0.001    0.000 __init__.py:11830(get_links)
+        1    0.000    0.000    0.001    0.001 string.py:1(<module>)
+      225    0.000    0.000    0.001    0.000 clean.py:48(_append_text)
+        8    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap_external>:1671(_fill_cache)
+        1    0.000    0.000    0.001    0.001 dataclasses.py:470(add_fns_to_class)
+        6    0.000    0.000    0.001    0.000 __init__.py:2891(__getitem__)
+        1    0.000    0.000    0.001    0.001 string.py:69(__init_subclass__)
+        8    0.001    0.000    0.001    0.000 {built-in method nt.listdir}
+        1    0.000    0.000    0.001    0.001 __init__.py:2875(__exit__)
+        1    0.001    0.001    0.001    0.001 __init__.py:4296(close)
+        1    0.000    0.000    0.001    0.001 mupdf.py:23299(reinit_singlethreaded)
+        1    0.001    0.001    0.001    0.001 {built-in method pymupdf._mupdf.reinit_singlethreaded}
+        5    0.000    0.000    0.001    0.000 __init__.py:5787(load_page)
+        2    0.000    0.000    0.001    0.000 _local.py:664(resolve)
+     3417    0.001    0.000    0.001    0.000 {method 'append' of 'list' objects}
+       82    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:162(__enter__)
+    56/11    0.000    0.000    0.001    0.000 _compiler.py:37(_compile)
+        1    0.000    0.000    0.001    0.001 scanner.py:1(<module>)
+        2    0.000    0.000    0.001    0.000 _local.py:717(mkdir)
+        2    0.000    0.000    0.001    0.000 <frozen ntpath>:689(realpath)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1081(source_to_code)
+      611    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfObj_swiginit}
+        8    0.000    0.000    0.000    0.000 <frozen zipimport>:68(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.compile}
+        3    0.000    0.000    0.000    0.000 inspect.py:3338(signature)
+        3    0.000    0.000    0.000    0.000 inspect.py:3062(from_callable)
+       43    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1615(_get_spec)
+       23    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:463(_lock_unlock_module)
+      7/3    0.000    0.000    0.000    0.000 inspect.py:2473(_signature_from_callable)
+     2691    0.000    0.000    0.000    0.000 {method 'items' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 encoder.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 threading.py:1(<module>)
+3438/3378    0.000    0.000    0.000    0.000 {built-in method builtins.len}
+        4    0.000    0.000    0.000    0.000 {built-in method nt._getfinalpathname}
+       82    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:124(setdefault)
+     2769    0.000    0.000    0.000    0.000 {method 'rstrip' of 'str' objects}
+        5    0.000    0.000    0.000    0.000 mupdf.py:50620(fz_load_page)
+     3246    0.000    0.000    0.000    0.000 {method 'strip' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 mupdf.py:53262(fz_open_document_with_stream_and_dir)
+        5    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_load_page}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_open_document_with_stream_and_dir}
+     2971    0.000    0.000    0.000    0.000 {method 'endswith' of 'str' objects}
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1712(path_hook_for_FileFinder)
+        1    0.000    0.000    0.000    0.000 entities.py:1(<module>)
+     1115    0.000    0.000    0.000    0.000 {method 'join' of 'str' objects}
+       82    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:426(_get_module_lock)
+        2    0.000    0.000    0.000    0.000 {built-in method nt.mkdir}
+        6    0.000    0.000    0.000    0.000 utils.py:568(getLinkDict)
+       43    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:829(spec_from_file_location)
+       79    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:137(_path_split)
+       37    0.000    0.000    0.000    0.000 __init__.py:14636(__init__)
+     2171    0.000    0.000    0.000    0.000 {method 'lower' of 'str' objects}
+       82    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:372(release)
+        2    0.000    0.000    0.000    0.000 __init__.py:355(namedtuple)
+       38    0.000    0.000    0.000    0.000 {built-in method _imp._fix_co_filename}
+      135    0.000    0.000    0.000    0.000 {method 'split' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method nt.open}
+        1    0.000    0.000    0.000    0.000 __init__.py:5314(init_doc)
+        3    0.000    0.000    0.000    0.000 inspect.py:2369(_signature_from_function)
+       59    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:420(__exit__)
+        9    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:169(_path_isdir)
+    16/12    0.000    0.000    0.000    0.000 typing.py:426(inner)
+       27    0.000    0.000    0.000    0.000 _compiler.py:241(_optimize_charset)
+       51    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:190(_path_abspath)
+       37    0.000    0.000    0.000    0.000 __init__.py:24043(util_make_rect)
+      9/5    0.000    0.000    0.000    0.000 typing.py:574(__getitem__)
+      122    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+       11    0.000    0.000    0.000    0.000 _compiler.py:509(_compile_info)
+        4    0.000    0.000    0.000    0.000 typing.py:806(Optional)
+       10    0.000    0.000    0.000    0.000 __init__.py:12898(rotation)
+       11    0.000    0.000    0.000    0.000 __init__.py:3911(_getMetadata)
+       39    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:693(_classify_pyc)
+        5    0.000    0.000    0.000    0.000 __init__.py:10889(cropbox)
+      195    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+        5    0.000    0.000    0.000    0.000 typing.py:753(Union)
+       51    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:177(_path_isabs)
+       11    0.000    0.000    0.000    0.000 mupdf.py:50868(fz_lookup_metadata2)
+       37    0.000    0.000    0.000    0.000 __init__.py:24082(handle_args)
+      113    0.000    0.000    0.000    0.000 {built-in method __new__ of type object at 0x00007FFDA15A08A0}
+      611    0.000    0.000    0.000    0.000 mupdf.py:61525(obj_enum_to_obj)
+       59    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:982(find_spec)
+       11    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_lookup_metadata2}
+       10    0.000    0.000    0.000    0.000 __init__.py:10862(bound)
+        7    0.000    0.000    0.000    0.000 <frozen abc>:105(__new__)
+        1    0.000    0.000    0.000    0.000 {built-in method nt._path_exists}
+        5    0.000    0.000    0.000    0.000 __init__.py:11442(first_link)
+       12    0.000    0.000    0.000    0.000 __init__.py:8614(rect)
+        5    0.000    0.000    0.000    0.000 __init__.py:12778(load_links)
+       10    0.000    0.000    0.000    0.000 __init__.py:16726(rect)
+        1    0.000    0.000    0.000    0.000 pymupdf.py:1(<module>)
+      451    0.000    0.000    0.000    0.000 _parser.py:260(get)
+        6    0.000    0.000    0.000    0.000 __init__.py:8586(next)
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.eval}
+       82    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:74(__new__)
+        1    0.000    0.000    0.000    0.000 __init__.py:596(__init__)
+       12    0.000    0.000    0.000    0.000 __init__.py:19762(JM_get_annot_xref_list2)
+        1    0.000    0.000    0.000    0.000 __init__.py:670(update)
+       11    0.000    0.000    0.000    0.000 _local.py:227(__str__)
+        6    0.000    0.000    0.000    0.000 __init__.py:8548(dest)
+        1    0.000    0.000    0.000    0.000 mupdf.py:41324(PdfDocument)
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1594(__init__)
+       58    0.000    0.000    0.000    0.000 enum.py:691(__call__)
+       10    0.000    0.000    0.000    0.000 mupdf.py:37051(__init__)
+       10    0.000    0.000    0.000    0.000 __init__.py:10678(annot_xrefs)
+        7    0.000    0.000    0.000    0.000 _local.py:289(drive)
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:997(exec_module)
+      469    0.000    0.000    0.000    0.000 {built-in method builtins.setattr}
+      116    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:89(_unpack_uint32)
+      925    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:491(_verbose_message)
+        8    0.000    0.000    0.000    0.000 {built-in method _imp.exec_builtin}
+        1    0.000    0.000    0.000    0.000 _abc.py:1(<module>)
+      407    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+      270    0.000    0.000    0.000    0.000 _parser.py:167(__getitem__)
+        5    0.000    0.000    0.000    0.000 typing.py:1423(__init__)
+       27    0.000    0.000    0.000    0.000 __init__.py:544(_as_pdf_page)
+      611    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.new_PdfObj}
+       39    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:726(_validate_timestamp_pyc)
+       10    0.000    0.000    0.000    0.000 __init__.py:21119(JM_page_rotation)
+        1    0.000    0.000    0.000    0.000 struct.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 mupdf.py:33211(FzPathWalker)
+        5    0.000    0.000    0.000    0.000 enum.py:1581(__or__)
+      237    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:139(<genexpr>)
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:989(create_module)
+      387    0.000    0.000    0.000    0.000 {method 'rpartition' of 'str' objects}
+    70/25    0.000    0.000    0.000    0.000 _parser.py:177(getwidth)
+        1    0.000    0.000    0.000    0.000 heapq.py:1(<module>)
+        2    0.000    0.000    0.000    0.000 _abc.py:460(is_dir)
+       42    0.000    0.000    0.000    0.000 inspect.py:2722(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method _collections._count_elements}
+       59    0.000    0.000    0.000    0.000 {built-in method _imp.is_builtin}
+        1    0.000    0.000    0.000    0.000 inspect.py:3280(__str__)
+       82    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:82(remove)
+       58    0.000    0.000    0.000    0.000 enum.py:1145(__new__)
+        6    0.000    0.000    0.000    0.000 _local.py:257(_parse_path)
+        6    0.000    0.000    0.000    0.000 __init__.py:8944(__init__)
+       59    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:232(__init__)
+        1    0.000    0.000    0.000    0.000 inspect.py:3283(format)
+       59    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:445(cb)
+       51    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1128(find_spec)
+        2    0.000    0.000    0.000    0.000 _local.py:510(stat)
+        8    0.000    0.000    0.000    0.000 {built-in method _imp.create_builtin}
+        1    0.000    0.000    0.000    0.000 {method 'write' of '_io.FileIO' objects}
+        2    0.000    0.000    0.000    0.000 _local.py:329(parent)
+      560    0.000    0.000    0.000    0.000 _parser.py:239(__next)
+       17    0.000    0.000    0.000    0.000 dataclasses.py:768(_get_field)
+       82    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:79(__init__)
+       11    0.000    0.000    0.000    0.000 enum.py:1592(__and__)
+       11    0.000    0.000    0.000    0.000 __init__.py:2827(__contains__)
+        5    0.000    0.000    0.000    0.000 {method 'sort' of 'list' objects}
+       14    0.000    0.000    0.000    0.000 _parser.py:97(closegroup)
+      295    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
+       37    0.000    0.000    0.000    0.000 __init__.py:24072(make_tuple)
+        1    0.000    0.000    0.000    0.000 __init__.py:2825(Document)
+       10    0.000    0.000    0.000    0.000 _local.py:498(__init__)
+      185    0.000    0.000    0.000    0.000 {method 'replace' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 mupdf.py:5680(pdf_processor)
+        1    0.000    0.000    0.000    0.000 {built-in method _imp.get_frozen_object}
+       17    0.000    0.000    0.000    0.000 __init__.py:10248(_pdf_page)
+       27    0.000    0.000    0.000    0.000 mupdf.py:60146(pdf_page_from_fz_page)
+       10    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.new_FzStextPage}
+       10    0.000    0.000    0.000    0.000 __init__.py:16421(__init__)
+       12    0.000    0.000    0.000    0.000 __init__.py:5983(page_count)
+        1    0.000    0.000    0.000    0.000 mupdf.py:53314(fz_open_file)
+      180    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:67(_relax_case)
+      113    0.000    0.000    0.000    0.000 clean.py:24(_remove_hyphenation)
+      611    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.obj_enum_to_obj}
+        3    0.000    0.000    0.000    0.000 enum.py:1444(_missing_)
+      160    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1226(__exit__)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_open_file}
+       17    0.000    0.000    0.000    0.000 inspect.py:2809(__str__)
+       22    0.000    0.000    0.000    0.000 __init__.py:21313(JM_py_from_rect)
+        1    0.000    0.000    0.000    0.000 _compression.py:1(<module>)
+        5    0.000    0.000    0.000    0.000 inspect.py:3010(__init__)
+        1    0.000    0.000    0.000    0.000 warnings.py:1(<module>)
+       81    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:645(parent)
+       82    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:173(__exit__)
+       12    0.000    0.000    0.000    0.000 extra.py:134(page_count_fz)
+       27    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_page_from_fz_page}
+       11    0.000    0.000    0.000    0.000 weakref.py:164(__setitem__)
+        1    0.000    0.000    0.000    0.000 _colorize.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:650(_calc_mode)
+        6    0.000    0.000    0.000    0.000 weakref.py:104(__init__)
+      160    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1222(__enter__)
+        1    0.000    0.000    0.000    0.000 dataclasses.py:610(_init_fn)
+       27    0.000    0.000    0.000    0.000 mupdf.py:44901(obj)
+        4    0.000    0.000    0.000    0.000 <frozen codecs>:322(decode)
+        6    0.000    0.000    0.000    0.000 _abc.py:130(with_segments)
+       39    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:670(_check_name_wrapper)
+        1    0.000    0.000    0.000    0.000 __init__.py:21384(JM_rect_from_py)
+       12    0.000    0.000    0.000    0.000 {built-in method pymupdf._extra.page_count_fz}
+       30    0.000    0.000    0.000    0.000 typing.py:1368(__setattr__)
+        1    0.000    0.000    0.000    0.000 __init__.py:24920(TOOLS)
+        3    0.000    0.000    0.000    0.000 __init__.py:2722(__init__)
+       12    0.000    0.000    0.000    0.000 _compiler.py:384(_mk_bitmap)
+       20    0.000    0.000    0.000    0.000 __init__.py:22257(args_match)
+        9    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:662(spec_from_loader)
+        1    0.000    0.000    0.000    0.000 __init__.py:9528(Page)
+      192    0.000    0.000    0.000    0.000 _parser.py:255(match)
+       24    0.000    0.000    0.000    0.000 __init__.py:8575(is_external)
+       51    0.000    0.000    0.000    0.000 {built-in method nt._path_splitroot}
+      165    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+        1    0.000    0.000    0.000    0.000 __init__.py:3982(_loadOutline)
+        1    0.000    0.000    0.000    0.000 threading.py:1350(__init__)
+      301    0.000    0.000    0.000    0.000 {built-in method _imp.acquire_lock}
+       40    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:48(_new_module)
+       20    0.000    0.000    0.000    0.000 _parser.py:448(_uniq)
+       10    0.000    0.000    0.000    0.000 _local.py:117(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:35545(__init__)
+        2    0.000    0.000    0.000    0.000 inspect.py:2091(_signature_bound_method)
+       12    0.000    0.000    0.000    0.000 __init__.py:19737(JM_get_annot_xref_list)
+      301    0.000    0.000    0.000    0.000 {built-in method _imp.release_lock}
+       27    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfPage_obj}
+       27    0.000    0.000    0.000    0.000 _compiler.py:214(_compile_charset)
+        5    0.000    0.000    0.000    0.000 __init__.py:9530(__init__)
+       51    0.000    0.000    0.000    0.000 {method 'extend' of 'list' objects}
+        7    0.000    0.000    0.000    0.000 {built-in method _abc._abc_init}
+        3    0.000    0.000    0.000    0.000 mupdf.py:25204(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:50604(fz_load_outline)
+    17/10    0.000    0.000    0.000    0.000 _compiler.py:434(_get_literal_prefix)
+       14    0.000    0.000    0.000    0.000 typing.py:173(_type_check)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_load_outline}
+        1    0.000    0.000    0.000    0.000 __init__.py:4094(_reset_page_refs)
+        1    0.000    0.000    0.000    0.000 {built-in method nt._path_isfile}
+       86    0.000    0.000    0.000    0.000 _parser.py:292(tell)
+      162    0.000    0.000    0.000    0.000 {method 'rfind' of 'str' objects}
+       11    0.000    0.000    0.000    0.000 __init__.py:8698(__init__)
+        4    0.000    0.000    0.000    0.000 __init__.py:5569(is_pdf)
+        2    0.000    0.000    0.000    0.000 mupdf.py:68126(set_diagnostic_callback)
+        3    0.000    0.000    0.000    0.000 functools.py:539(decorating_function)
+        6    0.000    0.000    0.000    0.000 inspect.py:1997(_signature_get_user_defined_method)
+       12    0.000    0.000    0.000    0.000 extra.py:116(JM_get_annot_xref_list)
+        8    0.000    0.000    0.000    0.000 inspect.py:386(isfunction)
+       19    0.000    0.000    0.000    0.000 _parser.py:311(_class_escape)
+       93    0.000    0.000    0.000    0.000 {built-in method _weakref._remove_dead_weakref}
+      108    0.000    0.000    0.000    0.000 _parser.py:163(__len__)
+      8/2    0.000    0.000    0.000    0.000 <frozen abc>:121(__subclasscheck__)
+       10    0.000    0.000    0.000    0.000 mupdf.py:47276(fz_bound_page)
+       48    0.000    0.000    0.000    0.000 enum.py:1574(_get_value)
+       10    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextPage_swiginit}
+      140    0.000    0.000    0.000    0.000 {built-in method nt.fspath}
+       10    0.000    0.000    0.000    0.000 enum.py:1434(_iter_member_by_def_)
+      8/2    0.000    0.000    0.000    0.000 {built-in method _abc._abc_subclasscheck}
+        8    0.000    0.000    0.000    0.000 _local.py:166(__fspath__)
+      164    0.000    0.000    0.000    0.000 {built-in method _thread.get_ident}
+        4    0.000    0.000    0.000    0.000 inspect.py:176(get_annotations)
+        1    0.000    0.000    0.000    0.000 mupdf.py:68147(fz_set_warning_callback)
+        5    0.000    0.000    0.000    0.000 typing.py:1307(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43663(PdfObj)
+      102    0.000    0.000    0.000    0.000 {method 'pop' of 'list' objects}
+        5    0.000    0.000    0.000    0.000 __init__.py:19262(JM_cropbox)
+       10    0.000    0.000    0.000    0.000 mupdf.py:58772(pdf_dict_get_inheritable)
+        1    0.000    0.000    0.000    0.000 <frozen genericpath>:84(getsize)
+        2    0.000    0.000    0.000    0.000 mupdf.py:68104(__init__)
+      116    0.000    0.000    0.000    0.000 {built-in method from_bytes}
+        1    0.000    0.000    0.000    0.000 <frozen abc>:117(__instancecheck__)
+        1    0.000    0.000    0.000    0.000 <frozen ntpath>:243(splitext)
+        6    0.000    0.000    0.000    0.000 <frozen _collections_abc>:808(get)
+       12    0.000    0.000    0.000    0.000 {built-in method pymupdf._extra.JM_get_annot_xref_list}
+        1    0.000    0.000    0.000    0.000 _abc.py:167(suffix)
+       51    0.000    0.000    0.000    0.000 {built-in method sys.intern}
+        1    0.000    0.000    0.000    0.000 __future__.py:1(<module>)
+       24    0.000    0.000    0.000    0.000 extra.py:122(Link_is_external)
+       82    0.000    0.000    0.000    0.000 {method 'remove' of 'list' objects}
+        2    0.000    0.000    0.000    0.000 inspect.py:3078(replace)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.new_FzRect}
+        5    0.000    0.000    0.000    0.000 typing.py:260(_collect_type_parameters)
+        1    0.000    0.000    0.000    0.000 __init__.py:586(Annot)
+        1    0.000    0.000    0.000    0.000 tarfile.py:852(TarInfo)
+        1    0.000    0.000    0.000    0.000 {built-in method _abc._abc_instancecheck}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:791(_code_to_timestamp_pyc)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5232(pdf_document)
+       10    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_bound_page}
+       68    0.000    0.000    0.000    0.000 {method 'format' of 'str' objects}
+       51    0.000    0.000    0.000    0.000 {built-in method _imp.find_frozen}
+       14    0.000    0.000    0.000    0.000 _parser.py:85(opengroup)
+       25    0.000    0.000    0.000    0.000 {built-in method fromkeys}
+        6    0.000    0.000    0.000    0.000 weakref.py:289(update)
+        5    0.000    0.000    0.000    0.000 mupdf.py:50590(fz_load_links)
+      285    0.000    0.000    0.000    0.000 {built-in method builtins.chr}
+        1    0.000    0.000    0.000    0.000 mupdf.py:40012(PdfAnnot)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextLineIterator_swigregister}
+        3    0.000    0.000    0.000    0.000 functools.py:36(update_wrapper)
+        5    0.000    0.000    0.000    0.000 extra.py:176(JM_cropbox)
+        3    0.000    0.000    0.000    0.000 {built-in method builtins.sorted}
+       63    0.000    0.000    0.000    0.000 {method 'pop' of 'dict' objects}
+       18    0.000    0.000    0.000    0.000 _compiler.py:396(_simple)
+        2    0.000    0.000    0.000    0.000 mupdf.py:61575(__init__)
+       15    0.000    0.000    0.000    0.000 typing.py:789(<genexpr>)
+       60    0.000    0.000    0.000    0.000 _parser.py:175(append)
+       10    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_dict_get_inheritable}
+        2    0.000    0.000    0.000    0.000 _local.py:346(name)
+        5    0.000    0.000    0.000    0.000 {built-in method pymupdf._extra.JM_cropbox}
+        6    0.000    0.000    0.000    0.000 _local.py:277(_raw_path)
+        7    0.000    0.000    0.000    0.000 _local.py:237(_format_parsed_parts)
+        2    0.000    0.000    0.000    0.000 _local.py:245(_from_parsed_parts)
+        3    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.new_FzColorspace}
+        1    0.000    0.000    0.000    0.000 __init__.py:1960(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:45187(PdfProcessor2)
+      109    0.000    0.000    0.000    0.000 {method 'find' of 'bytearray' objects}
+       24    0.000    0.000    0.000    0.000 {built-in method pymupdf._extra.Link_is_external}
+        9    0.000    0.000    0.000    0.000 _local.py:307(_tail)
+        8    0.000    0.000    0.000    0.000 cp1252.py:18(encode)
+        6    0.000    0.000    0.000    0.000 <frozen os>:711(__getitem__)
+      223    0.000    0.000    0.000    0.000 utils.py:78(<lambda>)
+       59    0.000    0.000    0.000    0.000 {built-in method _thread.allocate_lock}
+        5    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_load_links}
+       10    0.000    0.000    0.000    0.000 _local.py:505(__new__)
+       36    0.000    0.000    0.000    0.000 typing.py:1294(_is_dunder)
+        1    0.000    0.000    0.000    0.000 weakref.py:243(values)
+        5    0.000    0.000    0.000    0.000 typing.py:379(_remove_dups_flatten)
+       18    0.000    0.000    0.000    0.000 inspect.py:1434(formatannotation)
+        1    0.000    0.000    0.000    0.000 mupdf.py:24245(FzBuffer)
+       59    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:599(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:52396(fz_new_multi_archive)
+        2    0.000    0.000    0.000    0.000 _local.py:148(__truediv__)
+        2    0.000    0.000    0.000    0.000 encoder.py:205(iterencode)
+       12    0.000    0.000    0.000    0.000 mupdf.py:30554(rect)
+       11    0.000    0.000    0.000    0.000 _parser.py:230(__init__)
+        4    0.000    0.000    0.000    0.000 <frozen ntpath>:99(join)
+        1    0.000    0.000    0.000    0.000 functools.py:672(cache)
+        4    0.000    0.000    0.000    0.000 inspect.py:1812(getattr_static)
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+        1    0.000    0.000    0.000    0.000 _local.py:482(Path)
+        1    0.000    0.000    0.000    0.000 mupdf.py:33558(FzPixmap)
+        4    0.000    0.000    0.000    0.000 mupdf.py:22584(ll_pdf_specifics)
+        1    0.000    0.000    0.000    0.000 threading.py:869(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen ntpath>:50(normcase)
+       11    0.000    0.000    0.000    0.000 weakref.py:352(__init__)
+       10    0.000    0.000    0.000    0.000 mupdf.py:60970(pdf_to_int)
+        5    0.000    0.000    0.000    0.000 inspect.py:764(unwrap)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3220(fz_device)
+        1    0.000    0.000    0.000    0.000 tarfile.py:1667(TarFile)
+      123    0.000    0.000    0.000    0.000 {built-in method builtins.min}
+        1    0.000    0.000    0.000    0.000 mupdf.py:31748(FzOutput)
+       15    0.000    0.000    0.000    0.000 __init__.py:14861(width)
+       10    0.000    0.000    0.000    0.000 enum.py:1424(_iter_member_by_value_)
+       11    0.000    0.000    0.000    0.000 weakref.py:347(__new__)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_new_multi_archive}
+       18    0.000    0.000    0.000    0.000 __init__.py:14190(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4144(fz_document)
+       50    0.000    0.000    0.000    0.000 _parser.py:82(groups)
+        1    0.000    0.000    0.000    0.000 __init__.py:15864(Story)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:501(_requires_builtin_wrapper)
+        1    0.000    0.000    0.000    0.000 glob.py:527(_StringGlobber)
+        1    0.000    0.000    0.000    0.000 mupdf.py:37713(FzStream)
+       17    0.000    0.000    0.000    0.000 dataclasses.py:383(field)
+        1    0.000    0.000    0.000    0.000 __init__.py:2125(Xml)
+       11    0.000    0.000    0.000    0.000 weakref.py:105(remove)
+        2    0.000    0.000    0.000    0.000 mupdf.py:61367(__init__)
+        1    0.000    0.000    0.000    0.000 __init__.py:13278(Pixmap)
+       45    0.000    0.000    0.000    0.000 inspect.py:3057(<genexpr>)
+        1    0.000    0.000    0.000    0.000 _abc.py:403(PathBase)
+        1    0.000    0.000    0.000    0.000 _local.py:59(PurePath)
+        1    0.000    0.000    0.000    0.000 threading.py:620(set)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42985(PdfImageRewriterOptions)
+        2    0.000    0.000    0.000    0.000 {built-in method nt._path_normpath}
+        1    0.000    0.000    0.000    0.000 mupdf.py:2629(fz_font)
+       17    0.000    0.000    0.000    0.000 dataclasses.py:531(_field_init)
+       54    0.000    0.000    0.000    0.000 {method 'add' of 'set' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.dir}
+        1    0.000    0.000    0.000    0.000 {built-in method marshal.dumps}
+        1    0.000    0.000    0.000    0.000 __init__.py:8921(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:26967(FzDocument)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6259(pdf_image_rewriter_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46275(PdfWriteOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4323(fz_pwg_options)
+        3    0.000    0.000    0.000    0.000 dataclasses.py:437(add_fn)
+        1    0.000    0.000    0.000    0.000 __init__.py:203(Path)
+       82    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:158(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5556(pdf_font_desc)
+        1    0.000    0.000    0.000    0.000 __init__.py:20361(JM_fitz_config)
+        4    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_specifics}
+       12    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzLink_rect}
+        4    0.000    0.000    0.000    0.000 {built-in method _codecs.utf_8_decode}
+        1    0.000    0.000    0.000    0.000 mupdf.py:69(SwigPyIterator)
+       10    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_to_int}
+        1    0.000    0.000    0.000    0.000 __init__.py:102(CompleteDirs)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5487(pdf_cmap)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2966(fz_image)
+        2    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.new_DiagnosticCallback}
+        1    0.000    0.000    0.000    0.000 mupdf.py:39355(FzXml)
+        1    0.000    0.000    0.000    0.000 bz2.py:26(BZ2File)
+       53    0.000    0.000    0.000    0.000 {method '__contains__' of 'frozenset' objects}
+       57    0.000    0.000    0.000    0.000 {method 'isidentifier' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 <frozen os>:785(encodekey)
+       59    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:412(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30732(FzMatrix)
+        6    0.000    0.000    0.000    0.000 mupdf.py:30551(next)
+        1    0.000    0.000    0.000    0.000 clean.py:1(<module>)
+        4    0.000    0.000    0.000    0.000 inspect.py:1773(_check_class)
+        6    0.000    0.000    0.000    0.000 __init__.py:8661(uri)
+       20    0.000    0.000    0.000    0.000 _parser.py:171(__setitem__)
+        8    0.000    0.000    0.000    0.000 _compiler.py:465(_get_charset_prefix)
+        1    0.000    0.000    0.000    0.000 <frozen _collections_abc>:971(clear)
+        6    0.000    0.000    0.000    0.000 typing.py:1358(__getattr__)
+        6    0.000    0.000    0.000    0.000 _parser.py:371(_escape)
+        2    0.000    0.000    0.000    0.000 _local.py:252(_from_parsed_string)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5911(pdf_text_object_state)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1995(fz_context)
+        1    0.000    0.000    0.000    0.000 <string>:1(__create_fn__)
+       43    0.000    0.000    0.000    0.000 {method 'partition' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 <frozen abc>:110(register)
+       97    0.000    0.000    0.000    0.000 __init__.py:22157(CheckParent)
+       58    0.000    0.000    0.000    0.000 _parser.py:112(__init__)
+       18    0.000    0.000    0.000    0.000 {built-in method nt._path_splitroot_ex}
+        1    0.000    0.000    0.000    0.000 <frozen genericpath>:157(_splitext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4108(fz_page)
+       11    0.000    0.000    0.000    0.000 {built-in method _sre.compile}
+       10    0.000    0.000    0.000    0.000 __init__.py:529(_as_fz_page)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5787(pdf_csi)
+        1    0.000    0.000    0.000    0.000 mupdf.py:27675(FzDocumentWriter)
+       15    0.000    0.000    0.000    0.000 __init__.py:14728(height)
+        1    0.000    0.000    0.000    0.000 mupdf.py:25795(FzDevice)
+        1    0.000    0.000    0.000    0.000 __init__.py:14583(Rect)
+        1    0.000    0.000    0.000    0.000 __init__.py:14874(Shape)
+        1    0.000    0.000    0.000    0.000 _abc.py:101(PurePathBase)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5646(pdf_pattern)
+       60    0.000    0.000    0.000    0.000 __init__.py:8695(__getitem__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:50203(fz_is_infinite_rect)
+       14    0.000    0.000    0.000    0.000 typing.py:164(_type_convert)
+        1    0.000    0.000    0.000    0.000 __init__.py:5917(needs_pass)
+        4    0.000    0.000    0.000    0.000 _parser.py:273(getuntil)
+        1    0.000    0.000    0.000    0.000 {built-in method _abc._abc_register}
+        1    0.000    0.000    0.000    0.000 mupdf.py:5892(pdf_text_state)
+        1    0.000    0.000    0.000    0.000 mupdf.py:44702(PdfPage)
+        1    0.000    0.000    0.000    0.000 heapq.py:523(nlargest)
+       22    0.000    0.000    0.000    0.000 _compiler.py:568(isstring)
+        1    0.000    0.000    0.000    0.000 __init__.py:17249(IRect)
+        1    0.000    0.000    0.000    0.000 mupdf.py:35251(FzRect)
+       35    0.000    0.000    0.000    0.000 {method 'setdefault' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 mupdf.py:36686(FzStextPage)
+       64    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1600(<genexpr>)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29154(FzImage)
+       30    0.000    0.000    0.000    0.000 __init__.py:14630(__getitem__)
+        2    0.000    0.000    0.000    0.000 <frozen ntpath>:80(isabs)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2821(fz_pixmap)
+        1    0.000    0.000    0.000    0.000 __init__.py:8221(Font)
+        1    0.000    0.000    0.000    0.000 mupdf.py:33464(FzPdfocrOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5957(pdf_page)
+       67    0.000    0.000    0.000    0.000 {built-in method builtins.ord}
+       12    0.000    0.000    0.000    0.000 {built-in method _weakref.proxy}
+        1    0.000    0.000    0.000    0.000 mupdf.py:5315(pdf_write_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:26481(FzDevice2)
+       18    0.000    0.000    0.000    0.000 {built-in method builtins.repr}
+        1    0.000    0.000    0.000    0.000 mupdf.py:32528(FzPage)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4236(fz_band_writer)
+        1    0.000    0.000    0.000    0.000 weakref.py:252(popitem)
+       11    0.000    0.000    0.000    0.000 _parser.py:954(fix_flags)
+        4    0.000    0.000    0.000    0.000 _parser.py:264(getwhile)
+        1    0.000    0.000    0.000    0.000 mupdf.py:24886(FzColorspace)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3981(fz_outline)
+        1    0.000    0.000    0.000    0.000 __init__.py:192(_Extra)
+        1    0.000    0.000    0.000    0.000 dataclasses.py:407(_fields_in_init_order)
+        1    0.000    0.000    0.000    0.000 __init__.py:1297(ZipFile)
+        1    0.000    0.000    0.000    0.000 mupdf.py:28094(FzFont)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2057(fz_stream)
+        1    0.000    0.000    0.000    0.000 glob.py:331(_Globber)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5625(pdf_image_resource_key)
+        2    0.000    0.000    0.000    0.000 inspect.py:2117(_signature_is_builtin)
+        1    0.000    0.000    0.000    0.000 mupdf.py:23574(FzArchive)
+        8    0.000    0.000    0.000    0.000 {built-in method _codecs.charmap_encode}
+        6    0.000    0.000    0.000    0.000 extra.py:191(link_uri)
+        3    0.000    0.000    0.000    0.000 typing.py:2691(overload)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5822(pdf_filter_options)
+        1    0.000    0.000    0.000    0.000 threading.py:858(Thread)
+        1    0.000    0.000    0.000    0.000 mupdf.py:68143(fz_set_error_callback)
+        6    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzLink_next}
+       29    0.000    0.000    0.000    0.000 _compiler.py:31(_combine_flags)
+        1    0.000    0.000    0.000    0.000 mupdf.py:27893(FzDrawOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:34937(FzPwgOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42524(PdfFilterOptions)
+        1    0.000    0.000    0.000    0.000 __init__.py:14351(Quad)
+        1    0.000    0.000    0.000    0.000 table.py:1932(TableSettings)
+        1    0.000    0.000    0.000    0.000 _weakrefset.py:27(__exit__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2080(fz_output)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2573(fz_font_flags_t)
+        1    0.000    0.000    0.000    0.000 decoder.py:291(__init__)
+       10    0.000    0.000    0.000    0.000 enum.py:114(_iter_bits_lsb)
+        1    0.000    0.000    0.000    0.000 mupdf.py:23307(FzAaContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29961(FzIrect)
+        1    0.000    0.000    0.000    0.000 mupdf.py:50123(fz_is_document_reflowable)
+        3    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzColorspace_swiginit}
+        5    0.000    0.000    0.000    0.000 dataclasses.py:865(_set_new_attribute)
+        1    0.000    0.000    0.000    0.000 mupdf.py:37654(FzStoryElementPosition)
+        2    0.000    0.000    0.000    0.000 {built-in method _winapi.LCMapStringEx}
+        1    0.000    0.000    0.000    0.000 mupdf.py:26724(FzDisplayList)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5381(pdf_xref_entry)
+        1    0.000    0.000    0.000    0.000 lzma.py:38(LZMAFile)
+       52    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:653(has_location)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_is_infinite_rect}
+        1    0.000    0.000    0.000    0.000 mupdf.py:4262(fz_pcl_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:35086(FzQuad)
+       10    0.000    0.000    0.000    0.000 __init__.py:21072(JM_norm_rotation)
+        1    0.000    0.000    0.000    0.000 mupdf.py:51426(fz_needs_password)
+        1    0.000    0.000    0.000    0.000 traceback.py:424(StackSummary)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61322(internal_check_ndebug)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.SwigPyIterator_swigregister}
+       39    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1180(__init__)
+        2    0.000    0.000    0.000    0.000 typing.py:1122(_is_unpacked_typevartuple)
+        1    0.000    0.000    0.000    0.000 threading.py:428(notify_all)
+        1    0.000    0.000    0.000    0.000 mupdf.py:23862(FzBandWriter)
+        1    0.000    0.000    0.000    0.000 __init__.py:8490(Link)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4383(fz_story_element_position)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2717(fz_text_item)
+        1    0.000    0.000    0.000    0.000 threading.py:592(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5877(pdf_color_filter_options)
+        1    0.000    0.000    0.000    0.000 {method 'popitem' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 mupdf.py:6188(pdf_alert_event)
+        1    0.000    0.000    0.000    0.000 mupdf.py:45082(PdfProcessor)
+        3    0.000    0.000    0.000    0.000 {built-in method nt.getcwd}
+        5    0.000    0.000    0.000    0.000 typing.py:351(_deduplicate)
+        1    0.000    0.000    0.000    0.000 __init__.py:8673(Matrix)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63454(ll_pdf_repair_obj_outparams)
+        3    0.000    0.000    0.000    0.000 __init__.py:402(_int_rc)
+        1    0.000    0.000    0.000    0.000 threading.py:674(Barrier)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2755(fz_text_span)
+        1    0.000    0.000    0.000    0.000 mupdf.py:152(vectoruc)
+        2    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorGeneric_swiginit}
+        4    0.000    0.000    0.000    0.000 inspect.py:1799(_shadowed_dict)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1932(fz_error_context)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3040(fz_shade)
+        2    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.DiagnosticCallback_swiginit}
+       10    0.000    0.000    0.000    0.000 __init__.py:14794(is_infinite)
+        1    0.000    0.000    0.000    0.000 mupdf.py:129(uchar_array)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3666(fz_stext_char)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4034(fz_outline_iterator)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30466(FzLink)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_processor_swigregister}
+        6    0.000    0.000    0.000    0.000 {built-in method pymupdf._extra.link_uri}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:79(_pack_uint32)
+       39    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1205(get_filename)
+        4    0.000    0.000    0.000    0.000 <frozen ntpath>:146(splitdrive)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1439(internal_set_error_classes)
+       39    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1013(create_module)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4302(fz_pdfocr_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2679(fz_stroke_state)
+        1    0.000    0.000    0.000    0.000 mupdf.py:39072(FzTransition)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43322(PdfLayerConfigUi)
+        1    0.000    0.000    0.000    0.000 mupdf.py:41106(PdfCrypt)
+       12    0.000    0.000    0.000    0.000 {method 'translate' of 'bytearray' objects}
+       17    0.000    0.000    0.000    0.000 dataclasses.py:691(_is_classvar)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3880(fz_transition)
+        1    0.000    0.000    0.000    0.000 mupdf.py:24831(FzColorParams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:45963(PdfSanitizeFilterOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:24040(FzBitmap)
+        6    0.000    0.000    0.000    0.000 __init__.py:8491(__del__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:31249(FzOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:45838(PdfRedactOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:32874(FzPath)
+        1    0.000    0.000    0.000    0.000 __init__.py:16419(TextPage)
+        1    0.000    0.000    0.000    0.000 mupdf.py:23508(FzArc4)
+        1    0.000    0.000    0.000    0.000 reprlib.py:12(decorating_function)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3701(fz_stext_struct)
+        1    0.000    0.000    0.000    0.000 __init__.py:14164(Point)
+        1    0.000    0.000    0.000    0.000 mupdf.py:34580(FzPoint)
+        1    0.000    0.000    0.000    0.000 mupdf.py:257(vectori)
+        1    0.000    0.000    0.000    0.000 mupdf.py:25680(FzDefaultColorspaces)
+        1    0.000    0.000    0.000    0.000 table.py:1523(Table)
+        5    0.000    0.000    0.000    0.000 {built-in method _struct.calcsize}
+       17    0.000    0.000    0.000    0.000 dataclasses.py:591(_init_param)
+        1    0.000    0.000    0.000    0.000 mupdf.py:31071(FzMd5)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6047(pdf_filespec_params)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6119(pdf_pkcs7_signer)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5851(pdf_sanitize_filter_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6095(pdf_pkcs7_distinguished_name)
+        1    0.000    0.000    0.000    0.000 mupdf.py:25549(FzCookie)
+        1    0.000    0.000    0.000    0.000 mupdf.py:40938(PdfCmap)
+        1    0.000    0.000    0.000    0.000 traceback.py:989(TracebackException)
+       68    0.000    0.000    0.000    0.000 inspect.py:2775(name)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3646(fz_stext_line)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2027(fz_buffer)
+        1    0.000    0.000    0.000    0.000 mupdf.py:40869(PdfCleanOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:37588(FzStory)
+        3    0.000    0.000    0.000    0.000 functools.py:499(lru_cache)
+       64    0.000    0.000    0.000    0.000 inspect.py:2787(kind)
+        1    0.000    0.000    0.000    0.000 __init__.py:9384(Outline)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3356(fz_draw_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4216(fz_document_writer)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzRect_swiginit}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_is_document_reflowable}
+        1    0.000    0.000    0.000    0.000 mupdf.py:5104(pdf_lexbuf)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1965(fz_aa_context)
+        1    0.000    0.000    0.000    0.000 mupdf.py:31482(FzOutline)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2275(fz_archive)
+        1    0.000    0.000    0.000    0.000 mupdf.py:677(map_string_int)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63362(ll_pdf_parse_default_appearance_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61331(FzErrorBase)
+        1    0.000    0.000    0.000    0.000 <frozen os>:1126(__subclasshook__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2546(fz_text_decoder)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3005(fz_bitmap)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6233(pdf_mail_doc_event)
+        1    0.000    0.000    0.000    0.000 __init__.py:9044(Widget)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5415(pdf_xref)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1821(fz_quad)
+        1    0.000    0.000    0.000    0.000 mupdf.py:784(vectorq)
+        1    0.000    0.000    0.000    0.000 __init__.py:374(ZipInfo)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5943(pdf_redact_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:31640(FzOutlineIterator)
+        1    0.000    0.000    0.000    0.000 mupdf.py:38816(FzText)
+        1    0.000    0.000    0.000    0.000 mupdf.py:39023(FzTextSpan)
+        1    0.000    0.000    0.000    0.000 traceback.py:276(FrameSummary)
+       25    0.000    0.000    0.000    0.000 _compiler.py:426(_get_iscased)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6154(pdf_keystroke_event)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4194(fz_document_handler)
+        1    0.000    0.000    0.000    0.000 tarfile.py:330(_Stream)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1099(vector_fz_point)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6345(fz_install_load_system_font_funcs_args)
+        3    0.000    0.000    0.000    0.000 encoder.py:105(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_needs_password}
+        1    0.000    0.000    0.000    0.000 mupdf.py:3396(fz_layout_line)
+        1    0.000    0.000    0.000    0.000 __init__.py:1959(Archive)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3272(fz_cookie)
+        1    0.000    0.000    0.000    0.000 mupdf.py:33310(FzPclOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63003(ll_pdf_annot_default_appearance_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:34730(FzPool)
+        2    0.000    0.000    0.000    0.000 _parser.py:894(_parse_flags)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3959(fz_outline_item)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2699(fz_path_walker)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3412(fz_layout_block)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3798(fz_stext_position)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36590(FzStextOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62098(ll_fz_image_resolution_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61361(FzErrorGeneric)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61659(ll_fz_bitmap_details_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3942(fz_link_dest)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2149(fz_md5)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1782(fz_matrix)
+        1    0.000    0.000    0.000    0.000 mupdf.py:362(vectorf)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30165(FzJson)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6134(pdf_pkcs7_verifier)
+        1    0.000    0.000    0.000    0.000 mupdf.py:32413(FzOutput2)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61554(fz_convert_color2_v)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_match_chapter_page_number_outparams_swigregister}
+        4    0.000    0.000    0.000    0.000 _parser.py:303(checkgroupname)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2463(fz_store_type)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3813(fz_search_match)
+        6    0.000    0.000    0.000    0.000 __init__.py:8494(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:572(vectors)
+        1    0.000    0.000    0.000    0.000 __init__.py:862(ZipExtFile)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46069(PdfTextObjectState)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43498(PdfMailDocEvent)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_storable_swigregister}
+        1    0.000    0.000    0.000    0.000 mupdf.py:3897(fz_link)
+        1    0.000    0.000    0.000    0.000 threading.py:398(notify)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1309(vector_fz_stext_grid_divider)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5810(pdf_filter_factory)
+        1    0.000    0.000    0.000    0.000 mupdf.py:41287(PdfDocEvent)
+        2    0.000    0.000    0.000    0.000 inspect.py:2464(_descriptor_get)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5178(pdf_unsaved_sig)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5599(pdf_font_resource_key)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36146(FzShade)
+        1    0.000    0.000    0.000    0.000 mupdf.py:28901(FzHashTable)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42439(PdfFilterFactory)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46514(FzLinkIterator)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzAaContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzFunction_swigregister}
+        1    0.000    0.000    0.000    0.000 mupdf.py:3569(fz_stext_page)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5541(pdf_vmtx)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1717(fz_rect)
+        1    0.000    0.000    0.000    0.000 mupdf.py:23399(FzAes)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36430(FzStextGridDivider)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorBase_swigregister}
+        6    0.000    0.000    0.000    0.000 <frozen os>:779(check_str)
+        1    0.000    0.000    0.000    0.000 threading.py:281(__init__)
+        1    0.000    0.000    0.000    0.000 __init__.py:16765(TextWriter)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6299(pdf_clean_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5133(pdf_js_console)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2788(fz_hyphenator)
+        1    0.000    0.000    0.000    0.000 mupdf.py:34529(FzPixmapImage)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42620(PdfFontDesc)
+        1    0.000    0.000    0.000    0.000 threading.py:303(__enter__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:25354(FzCompressedBuffer)
+        1    0.000    0.000    0.000    0.000 mupdf.py:28048(FzFlotilla)
+        1    0.000    0.000    0.000    0.000 mupdf.py:28756(FzGlyph)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30347(FzLayoutBlock)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46661(FzStextPageIterator)
+        1    0.000    0.000    0.000    0.000 mupdf.py:39902(FzZipWriter)
+        1    0.000    0.000    0.000    0.000 _abc.py:55(ParserBase)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5163(pdf_layer_config_ui)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1204(vector_fz_rect)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46579(FzStextBlockIterator)
+        1    0.000    0.000    0.000    0.000 mupdf.py:35831(FzSeparations)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36392(FzStextChar)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61571(DiagnosticCallback)
+       11    0.000    0.000    0.000    0.000 _parser.py:76(__init__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2512(fz_default_colorspaces)
+        1    0.000    0.000    0.000    0.000 __init__.py:3057(__len__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:56(_SwigNonDynamicMeta)
+        1    0.000    0.000    0.000    0.000 mupdf.py:467(vectord)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29830(FzIntHeap)
+        1    0.000    0.000    0.000    0.000 mupdf.py:35946(FzSha256)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63148(ll_pdf_edit_text_field_value_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:37339(FzStextStruct)
+        1    0.000    0.000    0.000    0.000 mupdf.py:44975(PdfPkcs7DistinguishedName)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46176(PdfUnsavedSig)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63393(ll_pdf_parse_ind_obj_outparams)
+        2    0.000    0.000    0.000    0.000 _compiler.py:405(_generate_overlap_table)
+        1    0.000    0.000    0.000    0.000 __init__.py:305(get_env_int)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1703(fz_point)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3728(fz_stext_grid_divider)
+        1    0.000    0.000    0.000    0.000 mupdf.py:889(vector_search_page2_hit)
+        1    0.000    0.000    0.000    0.000 mupdf.py:994(vector_fz_font_ucs_gid)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5207(pdf_hint_page)
+        1    0.000    0.000    0.000    0.000 table.py:587(WordExtractor)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3842(fz_stext_page_block_iterator)
+        1    0.000    0.000    0.000    0.000 mupdf.py:33401(FzPclmOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29043(FzHyphTrie)
+        1    0.000    0.000    0.000    0.000 table.py:2025(TableFinder)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36513(FzStextGridPositions)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_output_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfJs_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.internal_check_ndebug}
+        1    0.000    0.000    0.000    0.000 __init__.py:305(escape)
+        4    0.000    0.000    0.000    0.000 enum.py:198(__get__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2802(fz_hyph_trie)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3114(fz_function)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3625(fz_stext_block)
+        1    0.000    0.000    0.000    0.000 tarfile.py:605(_FileInFile)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6364(fz_font_ucs_gid)
+        1    0.000    0.000    0.000    0.000 mupdf.py:33236(FzPathWalker2)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43099(PdfJs)
+        1    0.000    0.000    0.000    0.000 mupdf.py:38587(FzString)
+        1    0.000    0.000    0.000    0.000 mupdf.py:39220(FzVertex)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42406(PdfFilespecParams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43630(PdfMrange)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63276(ll_pdf_lookup_page_loc_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63474(ll_pdf_resolve_link_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_search_match_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_story_element_position_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzLink_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextGridPositions_swigregister}
+        2    0.000    0.000    0.000    0.000 inspect.py:2131(_signature_is_functionlike)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2531(fz_colorspace)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3856(fz_image_raft_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36338(FzStextBlock)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43461(PdfLockedFields)
+        1    0.000    0.000    0.000    0.000 mupdf.py:45930(PdfRevPageMap)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_string_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_image_rewriter_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextBlock_swigregister}
+       10    0.000    0.000    0.000    0.000 __future__.py:83(__init__)
+        1    0.000    0.000    0.000    0.000 string.py:188(Formatter)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3331(fz_culling_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1845(fz_alloc_context)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1951(fz_warn_context)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2117(fz_option)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2136(fz_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4366(fz_svg_device_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29704(FzInstallLoadSystemFontFuncsArgs2)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43577(PdfMarkList)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29076(FzHyphenator)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62550(ll_fz_new_display_list_from_svg_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62565(ll_fz_new_display_list_from_svg_xml_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62466(ll_fz_match_stext_page_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_locks_context_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_store_hash_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_lexbuf_large_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_cmap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzArchive_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPixmap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfImageRewriterOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfProcessor_swigregister}
+        7    0.000    0.000    0.000    0.000 {method 'setter' of 'property' objects}
+       13    0.000    0.000    0.000    0.000 {built-in method builtins.callable}
+        1    0.000    0.000    0.000    0.000 mupdf.py:1762(fz_irect)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2491(fz_color_params)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2341(fz_location)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5613(pdf_colorspace_resource_key)
+        1    0.000    0.000    0.000    0.000 mupdf.py:25638(FzCullingOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36047(FzSha512)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43269(PdfLayerConfig)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43531(PdfMarkBits)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_sha256_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_range_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_js_console_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzLayoutLine_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPclmOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextChar_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfPage_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfPkcs7Signer_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfXrefEntry_swigregister}
+        2    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.new_FzErrorGeneric}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_encode_character_with_fallback_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_new_display_list_from_svg_outparams_swigregister}
+       17    0.000    0.000    0.000    0.000 dataclasses.py:288(__init__)
+        1    0.000    0.000    0.000    0.000 _weakrefset.py:37(__init__)
+        1    0.000    0.000    0.000    0.000 extra.py:56(_SwigNonDynamicMeta)
+        1    0.000    0.000    0.000    0.000 glob.py:8(Translator)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2188(fz_sha512)
+        1    0.000    0.000    0.000    0.000 mupdf.py:28630(FzFontFlagsT)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29781(FzInt2Heap)
+        1    0.000    0.000    0.000    0.000 mupdf.py:34820(FzPoolArray)
+        1    0.000    0.000    0.000    0.000 mupdf.py:35762(FzSearchQuad)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30612(FzLocation)
+        1    0.000    0.000    0.000    0.000 mupdf.py:37306(FzStextPosition)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42685(PdfFontResourceKey)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43062(PdfJournal)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42769(PdfGraftMap)
+        1    0.000    0.000    0.000    0.000 mupdf.py:45049(PdfPkcs7Verifier)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63192(ll_pdf_js_event_result_validate_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63588(ll_pdf_walk_tree_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63560(ll_pdf_tos_make_trm_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_aes_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_range_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_page_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzCompressedImage_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPwgOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzRect_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_separation_equivalent_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_sample_shade_function_outparams_swigregister}
+       17    0.000    0.000    0.000    0.000 dataclasses.py:519(_field_assign)
+       17    0.000    0.000    0.000    0.000 dataclasses.py:699(_is_initvar)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5667(pdf_resource_stack)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5401(pdf_xref_subsec)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29656(FzInstallLoadSystemFontFuncsArgs)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42718(PdfFunction)
+        1    0.000    0.000    0.000    0.000 mupdf.py:44937(PdfPattern)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63410(ll_pdf_parse_journal_obj_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_document_handler_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_text_state_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_install_load_system_font_funcs_args_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzIntptr_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStore_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStory_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorSyntax_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_new_test_device_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 mupdf.py:2243(fz_getopt_long_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1876(fz_locks_context)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2223(fz_aes)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2263(fz_archive_handler)
+        1    0.000    0.000    0.000    0.000 mupdf.py:23366(FzActivityContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:25437(FzCompressedImage)
+        1    0.000    0.000    0.000    0.000 mupdf.py:27584(FzDocumentHandler)
+        1    0.000    0.000    0.000    0.000 mupdf.py:28667(FzFunction)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29912(FzIntptrHeap)
+        1    0.000    0.000    0.000    0.000 mupdf.py:38771(FzSvgDeviceOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43378(PdfLexbuf)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46019(PdfSanitizeFilterOptions2)
+        1    0.000    0.000    0.000    0.000 mupdf.py:44632(PdfObjectLabels)
+        1    0.000    0.000    0.000    0.000 mupdf.py:45893(PdfResourceStack)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62241(ll_fz_lookup_noto_emoji_font_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62284(ll_fz_lookup_noto_music_font_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62736(ll_fz_read_best_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63092(ll_pdf_decode_cmap_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.vectorf_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_layer_config_ui_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_csi_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_color_filter_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_font_ucs_gid_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzInstallLoadSystemFontFuncsArgs_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStrokeState_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfFontDesc_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_buffer_extract_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_eval_function_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 __init__.py:287(get_env_bool)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2328(fz_json_object)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2205(fz_arc4)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2361(fz_storable)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4287(fz_pclm_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4476(pdf_mark_list)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29879(FzIntptr)
+        1    0.000    0.000    0.000    0.000 mupdf.py:35658(FzSearch)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63019(ll_pdf_annot_default_appearance_unmapped_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:37464(FzStoreHash)
+        1    0.000    0.000    0.000    0.000 mupdf.py:39322(FzWriteStoryPositions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:39130(FzTree)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46143(PdfTextState)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46209(PdfVectorizeFilterOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62636(ll_fz_open_image_decomp_stream_from_buffer_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_irect_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_font_desc_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_resource_stack_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_filter_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzLayoutChar_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzRange_swigregister}
+        1    0.000    0.000    0.000    0.000 mupdf.py:5528(pdf_hmtx)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2931(fz_compressed_buffer)
+        1    0.000    0.000    0.000    0.000 mupdf.py:23792(FzArchiveHandler)
+        1    0.000    0.000    0.000    0.000 mupdf.py:26687(FzDeviceContainerStack)
+        1    0.000    0.000    0.000    0.000 mupdf.py:34892(FzPtrHeap)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46624(FzStextLineIterator)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29010(FzHyphContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30575(FzLinkDest)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63048(ll_pdf_annot_line_ending_styles_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:38939(FzTextDecoder)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42952(PdfImageResourceKey)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43170(PdfJsConsole)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43236(PdfLaunchUrlEvent)
+        1    0.000    0.000    0.000    0.000 mupdf.py:44669(PdfOcgDescriptor)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46477(PdfXrefSubsec)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62821(ll_fz_search_stext_page_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63489(ll_pdf_sample_shade_function_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_grid_info_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_position_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_image_resource_key_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_filter_factory_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPathWalker_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_page_presentation_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_signature_contents_outparams_swigregister}
+        6    0.000    0.000    0.000    0.000 __init__.py:8927(__setattr__)
+        1    0.000    0.000    0.000    0.000 __init__.py:23116(Walker)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3743(fz_stext_grid_positions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5449(pdf_range)
+        2    0.000    0.000    0.000    0.000 encoder.py:263(_make_iterencode)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3451(fz_stext_page_details)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4401(fz_write_story_position)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3380(fz_layout_char)
+        1    0.000    0.000    0.000    0.000 mupdf.py:23472(FzAllocContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:23829(FzArchiveHandlerContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:27642(FzDocumentHandlerContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29118(FzIccProfile)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29623(FzImageRaftOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62197(ll_fz_lookup_cjk_font_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62678(ll_fz_parse_page_range_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36014(FzSha384)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36480(FzStextGridInfo)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42820(PdfGstate)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42853(PdfHintPage)
+        1    0.000    0.000    0.000    0.000 mupdf.py:38630(FzStrokeState)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62933(ll_fz_warning_callback_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63077(ll_pdf_count_q_balance_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63426(ll_pdf_print_encrypted_obj_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.vectori_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_outline_item_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_vectorize_filter_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_text_object_state_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_pkcs7_signer_swigregister}
+        5    0.000    0.000    0.000    0.000 {method 'update' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 weakref.py:121(_commit_removals)
+       26    0.000    0.000    0.000    0.000 inspect.py:2779(default)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1919(fz_string)
+        1    0.000    0.000    0.000    0.000 threading.py:269(Condition)
+        1    0.000    0.000    0.000    0.000 threading.py:141(_RLock)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3129(fz_device_container_stack)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3761(fz_stext_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5121(pdf_lexbuf_large)
+        1    0.000    0.000    0.000    0.000 mupdf.py:29748(FzInt2)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30120(FzJbig2Globals)
+        1    0.000    0.000    0.000    0.000 mupdf.py:35729(FzSearchMatch)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62212(ll_fz_lookup_cjk_font_by_language_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:38979(FzTextItem)
+        1    0.000    0.000    0.000    0.000 mupdf.py:41250(PdfCycleList)
+        1    0.000    0.000    0.000    0.000 mupdf.py:37124(FzStextPageBlockIterator)
+        1    0.000    0.000    0.000    0.000 mupdf.py:45786(PdfRecolorOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61597(StoryPositionsCallback)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61746(ll_fz_compress_brotli_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62368(ll_fz_lookup_option_float_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63378(ll_pdf_parse_default_appearance_unmapped_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63574(ll_pdf_undoredo_state_outparams)
+        1    0.000    0.000    0.000    0.000 decoder.py:261(JSONDecoder)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.uchar_array_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.vectorq_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_colorspace_resource_key_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_pattern_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_filespec_params_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_recolor_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzBuffer_swigregister}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1103(_resolve_filename)
+        1    0.000    0.000    0.000    0.000 _weakrefset.py:85(add)
+        1    0.000    0.000    0.000    0.000 _compression.py:9(BaseStream)
+        1    0.000    0.000    0.000    0.000 warnings.py:442(catch_warnings)
+        1    0.000    0.000    0.000    0.000 __init__.py:23547(JM_new_lineart_device_Device)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4464(pdf_mark_bits)
+        1    0.000    0.000    0.000    0.000 mupdf.py:25321(FzColorspaceContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:28597(FzFontContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5866(pdf_vectorize_filter_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:28856(FzHalftone)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30304(FzKeyStorable)
+        1    0.000    0.000    0.000    0.000 mupdf.py:31179(FzOption)
+        1    0.000    0.000    0.000    0.000 mupdf.py:32487(FzOverprint)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62041(ll_fz_get_pixmap_mask_from_image_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62721(ll_fz_propose_table_within_bounds_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36296(FzShaperDataT)
+        1    0.000    0.000    0.000    0.000 mupdf.py:37169(FzStextPageDetails)
+        1    0.000    0.000    0.000    0.000 mupdf.py:37550(FzStoreType)
+        1    0.000    0.000    0.000    0.000 mupdf.py:39289(FzWriteStoryPosition)
+        1    0.000    0.000    0.000    0.000 mupdf.py:39979(PdfAlertEvent)
+        1    0.000    0.000    0.000    0.000 mupdf.py:41040(PdfColorFilterOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42886(PdfHintShared)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46242(PdfVmtx)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46444(PdfXrefEntry)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.vectoruc_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.map_string_int_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_point_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_error_context_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_context_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_shaper_data_t_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_font_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_pkcs7_distinguished_name_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_pkcs7_verifier_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_doc_event_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzImage_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfTextObjectState_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzLinkIterator_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_convert_color2_v_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.DiagnosticCallback_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_tos_make_trm_outparams_swigregister}
+        7    0.000    0.000    0.000    0.000 <frozen _collections_abc>:439(__subclasshook__)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3829(fz_search_result)
+        1    0.000    0.000    0.000    0.000 string.py:57(Template)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2775(fz_text)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3065(fz_vertex)
+        1    0.000    0.000    0.000    0.000 mupdf.py:31606(FzOutlineItem)
+        1    0.000    0.000    0.000    0.000 mupdf.py:25511(FzContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6333(fz_search_page2_hit)
+        1    0.000    0.000    0.000    0.000 mupdf.py:28723(FzGetoptLongOptions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30433(FzLayoutLine)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62026(ll_fz_get_pixmap_from_image_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62255(ll_fz_lookup_noto_font_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:38738(FzStyleContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:41217(PdfCsi)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36549(FzStextLine)
+        1    0.000    0.000    0.000    0.000 mupdf.py:45016(PdfPkcs7Signer)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46373(PdfXrange)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63134(ll_pdf_dict_get_string_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63347(ll_pdf_page_write_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63220(ll_pdf_load_encoding_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.vectors_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.vector_fz_rect_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.vector_fz_stext_grid_divider_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_rect_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_alloc_context_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_warn_context_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_getopt_long_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_default_colorspaces_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_text_decoder_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_compressed_buffer_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_vertex_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_cycle_list_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_font_resource_key_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_alert_event_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_launch_url_event_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_clean_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPathWalker2_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPoolArray_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzSearch_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextStruct_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfGraftMap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_base14_font_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_dict_get_string_outparams_swigregister}
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1303(__init__)
+        1    0.000    0.000    0.000    0.000 warnings.py:518(deprecated)
+        1    0.000    0.000    0.000    0.000 _compression.py:33(DecompressReader)
+        1    0.000    0.000    0.000    0.000 __init__.py:1205(_ZipWriteFile)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2602(fz_shaper_data_t)
+        1    0.000    0.000    0.000    0.000 mupdf.py:27982(FzErrorContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:28823(FzGlyphCache)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30397(FzLayoutChar)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30679(FzLocksContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:36263(FzShadeColorCache)
+        1    0.000    0.000    0.000    0.000 mupdf.py:37372(FzStorable)
+        1    0.000    0.000    0.000    0.000 mupdf.py:37431(FzStore)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42919(PdfHmtx)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43203(PdfKeystrokeEvent)
+        1    0.000    0.000    0.000    0.000 mupdf.py:43428(PdfLexbufLarge)
+        1    0.000    0.000    0.000    0.000 mupdf.py:46406(PdfXref)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61830(ll_fz_decode_barcode_from_page_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62012(ll_fz_get_option_by_index_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62227(ll_fz_lookup_noto_boxes_font_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62452(ll_fz_match_page_number_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62664(ll_fz_paint_shade_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63603(ll_pdf_zugferd_profile_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.vectord_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.vector_search_page2_hit_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_quad_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_aa_context_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_buffer_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_md5_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_color_params_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_font_flags_t_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_text_item_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_function_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_device_container_stack_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_draw_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_block_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_image_raft_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_link_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_pdfocr_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_mark_bits_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_lexbuf_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_unsaved_sig_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_keystroke_event_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzAllocContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzArchiveHandler_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzBandWriter_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzColorParams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzCookie_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzDocumentHandler_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzDocumentWriter_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzLocation_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzLocksContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPixmapImage_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPtrHeap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzShaperDataT_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStoreType_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzTuningContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfDocument_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfObj_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfRange_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_deflate_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_cjk_font_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_new_display_list_from_svg_xml_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_annot_interior_color_outparams_swigregister}
+       18    0.000    0.000    0.000    0.000 dataclasses.py:411(<genexpr>)
+        1    0.000    0.000    0.000    0.000 _weakrefset.py:21(__enter__)
+       18    0.000    0.000    0.000    0.000 dataclasses.py:1172(<genexpr>)
+       15    0.000    0.000    0.000    0.000 typing.py:1427(<genexpr>)
+        1    0.000    0.000    0.000    0.000 threading.py:318(_is_owned)
+        1    0.000    0.000    0.000    0.000 mupdf.py:1983(fz_activity_context)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2105(fz_option_enums)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2380(fz_key_storable)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4413(fz_write_story_positions)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5148(pdf_layer_config)
+        1    0.000    0.000    0.000    0.000 mupdf.py:25474(FzCompressionParams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:28015(FzErrorStackSlot)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6171(pdf_doc_event)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6221(pdf_launch_url_event)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30238(FzJsonArray)
+        1    0.000    0.000    0.000    0.000 mupdf.py:30271(FzJsonObject)
+        1    0.000    0.000    0.000    0.000 mupdf.py:31216(FzOptionEnums)
+        1    0.000    0.000    0.000    0.000 mupdf.py:35218(FzRange)
+        1    0.000    0.000    0.000    0.000 mupdf.py:35795(FzSearchResult)
+        1    0.000    0.000    0.000    0.000 mupdf.py:39187(FzTuningContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:39256(FzWarnContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:39869(FzXmlDoc)
+        1    0.000    0.000    0.000    0.000 mupdf.py:41073(PdfColorspaceResourceKey)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61349(FzErrorNone)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61676(ll_fz_buffer_extract_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61732(ll_fz_clamp_color_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61914(ll_fz_dom_get_attribute_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62155(ll_fz_keep_imp_locked_aux_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62382(ll_fz_lookup_option_integer_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62891(ll_fz_strtof_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62919(ll_fz_subset_ttf_for_gids_outparams)
+        1    0.000    0.000    0.000    0.000 encoder.py:74(JSONEncoder)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63518(ll_pdf_sprint_obj_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.vector_fz_point_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_matrix_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_activity_context_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stream_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_option_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_arc4_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_json_array_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_json_object_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_location_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_key_storable_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_colorspace_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_text_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_hyphenator_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_image_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_device_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_cookie_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_page_details_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_page_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_char_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_search_quad_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_link_dest_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_document_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_document_writer_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_pcl_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_hint_page_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_mail_doc_event_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzActivityContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzAes_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzArc4_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzCompressedBuffer_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzDefaultColorspaces_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzDevice2_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzDisplayList_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzDrawOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorStackSlot_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzFont_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzFontFlagsT_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzOutlineIterator_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPath_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPclOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPool_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzQuad_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzShade_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextPageDetails_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzSvgDeviceOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfAnnot_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfFontResourceKey_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfGstate_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfJournal_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfKeystrokeEvent_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfProcessor2_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfSanitizeFilterOptions2_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfXrefSubsec_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextBlockIterator_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorGeneric_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorArgument_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorUnsupported_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_decode_barcode_from_display_list_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_decode_barcode_from_page_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_decode_barcode_from_page2_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_decode_barcode_from_pixmap_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_option_unsigned_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_read_best_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_obj_memo_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_walk_tree_outparams_swigregister}
+        4    0.000    0.000    0.000    0.000 {method 'index' of 'list' objects}
+        2    0.000    0.000    0.000    0.000 <frozen codecs>:189(__init__)
+        2    0.000    0.000    0.000    0.000 inspect.py:310(ismethoddescriptor)
+       11    0.000    0.000    0.000    0.000 __init__.py:429(<genexpr>)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5462(pdf_xrange)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2316(fz_json_array)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5220(pdf_hint_shared)
+        1    0.000    0.000    0.000    0.000 table.py:426(WordMap)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42588(PdfFilterOptions2)
+        1    0.000    0.000    0.000    0.000 mupdf.py:45753(PdfRange)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61645(ll_fz_bidi_fragment_text_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61760(ll_fz_convert_color_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61788(ll_fz_convert_separation_colors_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61928(ll_fz_drop_imp16_aux_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62169(ll_fz_lookup_base14_font_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62312(ll_fz_lookup_noto_symbol2_font_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62508(ll_fz_new_buffer_from_flattened_stext_page_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62594(ll_fz_new_svg_device_with_id_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63120(ll_pdf_dict_get_put_drop_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:68248(fz_install_load_system_font_funcs_args3)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.vector_fz_font_ucs_gid_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_archive_handler_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_store_type_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stroke_state_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_path_walker_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_text_span_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_pixmap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_bitmap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_shade_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_transition_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_page_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_hint_shared_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_xref_entry_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzColorspaceContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzCompressionParams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzCullingOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzDevice_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzDeviceContainerStack_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzFlotilla_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzFontContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzHyphTrie_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzHyphenator_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzIccProfile_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzIntptrHeap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzJsonArray_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzOutlineItem_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzOutput_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPdfocrOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzSearchQuad_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzSha256_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzSha384_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzSha512_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzString_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStyleContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzText_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzTransition_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzTree_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzZipWriter_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfCleanOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfCrypt_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfDocEvent_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfFilespecParams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfFilterOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfFunction_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfLaunchUrlEvent_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfLayerConfig_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfLockedFields_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfMrange_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfPkcs7Verifier_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfResourceStack_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfRevPageMap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextPageIterator_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorNone_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorLibrary_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorAbort_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.StoryPositionsCallback_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_bitmap_details_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_chartorunen_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_clamp_color_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_decode_barcode_from_pixmap2_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_decomp_image_from_stream_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_grisu_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_image_resolution_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_noto_emoji_font_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_new_brotli_data_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_subset_ttf_for_gids_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_annot_callout_line_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_load_image_stream_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_process_contents_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_resolve_link_outparams_swigregister}
+        7    0.000    0.000    0.000    0.000 enum.py:1441(<lambda>)
+       17    0.000    0.000    0.000    0.000 dataclasses.py:705(_is_kw_only)
+       18    0.000    0.000    0.000    0.000 dataclasses.py:1111(<genexpr>)
+        1    0.000    0.000    0.000    0.000 __init__.py:16139(FitResult)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2398(fz_store_hash)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2903(fz_range)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3786(fz_search_quad)
+        1    0.000    0.000    0.000    0.000 mupdf.py:4452(pdf_cycle_list)
+        1    0.000    0.000    0.000    0.000 table.py:388(TextMap)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62750(ll_fz_resolve_link_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61631(ll_fz_apply_search_options_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61872(ll_fz_decode_barcode_from_pixmap2_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61942(ll_fz_drop_imp_aux_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61998(ll_fz_fill_pixmap_with_color_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62056(ll_fz_getopt_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62396(ll_fz_lookup_option_unsigned_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62650(ll_fz_page_presentation_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62779(ll_fz_search_display_list_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62849(ll_fz_store_scavenge_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62905(ll_fz_subset_cff_for_gids_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62975(ll_pdf_annot_callout_line_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63063(ll_pdf_array_get_string_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63178(ll_pdf_field_event_validate_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63234(ll_pdf_load_image_stream_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63248(ll_pdf_load_to_unicode_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63319(ll_pdf_obj_memo_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63504(ll_pdf_signature_contents_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_option_enums_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_archive_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_json_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_layout_line_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_line_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_struct_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_grid_divider_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_grid_positions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_stext_page_block_iterator_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_outline_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_outline_iterator_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_pwg_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_write_story_position_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_mark_list_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_layer_config_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_rev_page_map_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_write_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_xref_subsec_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_xref_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_mrange_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_hmtx_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzBitmap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzGlyphCache_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzHalftone_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzImageRaftOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzInstallLoadSystemFontFuncsArgs2_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzIntHeap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzIrect_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzJbig2Globals_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzJson_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzJsonObject_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzKeyStorable_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzLayoutBlock_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzLinkDest_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzMd5_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzSeparations_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextPosition_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStorable_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStoreHash_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStream_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzTextDecoder_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzTextSpan_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzWarnContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfAlertEvent_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfCmap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfFilterFactory_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfFilterOptions2_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfJsConsole_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfMarkList_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfSanitizeFilterOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorSystem_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorTrylater_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorRepaired_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_bidi_fragment_text_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_chartorune_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_compress_brotli_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_convert_color_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_convert_error_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_convert_separation_colors_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_fill_pixmap_with_color_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_get_option_by_index_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_init_search_options_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_noto_symbol1_font_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_option_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_new_draw_device_with_options_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_parse_page_range_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_parse_search_options_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_strsep_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_warning_callback_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_annot_default_appearance_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_edit_text_field_value_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_eval_function_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_parse_default_appearance_unmapped_outparams_swigregister}
+        4    0.000    0.000    0.000    0.000 {method 'extend' of 'bytearray' objects}
+        3    0.000    0.000    0.000    0.000 {method 'values' of 'mappingproxy' objects}
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1158(create_module)
+        1    0.000    0.000    0.000    0.000 __init__.py:23474(JM_new_bbox_device_Device)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2305(fz_json)
+        1    0.000    0.000    0.000    0.000 __init__.py:23872(ElementPosition)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2171(fz_sha256)
+        1    0.000    0.000    0.000    0.000 mupdf.py:3613(fz_stext_grid_info)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61690(ll_fz_buffer_storage_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61774(ll_fz_convert_error_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61802(ll_fz_decode_barcode_from_display_list_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61858(ll_fz_decode_barcode_from_pixmap_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61886(ll_fz_decomp_image_from_stream_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61956(ll_fz_encode_character_with_fallback_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61984(ll_fz_eval_function_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62070(ll_fz_getopt_long_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62494(ll_fz_new_brotli_data_from_buffer_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62608(ll_fz_new_test_device_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62622(ll_fz_open_image_decomp_stream_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63164(ll_pdf_eval_function_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63333(ll_pdf_page_presentation_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63440(ll_pdf_process_contents_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_culling_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_layout_char_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_band_writer_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_pclm_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_write_story_positions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzArchiveHandlerContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzGetoptLongOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzGlyph_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzInt2_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzOutline_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzOutput2_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzShadeColorCache_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextPage_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzTextItem_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzVertex_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfColorFilterOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfFilterFactory2_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfImageResourceKey_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfMailDocEvent_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfMarkBits_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfTextState_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfXrange_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_dom_get_attribute_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_drop_imp_aux_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_get_pixmap_from_image_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_get_pixmap_mask_from_image_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_builtin_font_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_noto_boxes_font_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_noto_music_font_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_option_enum_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_match_display_list_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_new_brotli_data_from_buffer_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_new_deflated_data_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_paint_shade_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_propose_table_within_bounds_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_store_scavenge_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_subset_cff_for_gids_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_annot_MK_BC_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_annot_default_appearance_unmapped_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_count_q_balance_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_decode_cmap_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_js_execute_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_load_encoding_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_parse_ind_obj_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_parse_journal_obj_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_repair_obj_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_sprint_obj_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_start_throw_on_repair_outparams_swigregister}
+        6    0.000    0.000    0.000    0.000 {method 'upper' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 inspect.py:302(isclass)
+        4    0.000    0.000    0.000    0.000 typing.py:553(__repr__)
+        1    0.000    0.000    0.000    0.000 __init__.py:2776(DisplayList)
+        1    0.000    0.000    0.000    0.000 __init__.py:23630(JM_new_texttrace_device)
+        1    0.000    0.000    0.000    0.000 _wxcolors.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 tarfile.py:734(OutsideDestinationError)
+        1    0.000    0.000    0.000    0.000 mupdf.py:6314(pdf_recolor_options)
+        1    0.000    0.000    0.000    0.000 mupdf.py:42492(PdfFilterFactory2)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61816(ll_fz_decode_barcode_from_display_list2_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62113(ll_fz_init_search_options_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62141(ll_fz_keep_imp_aux_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62183(ll_fz_lookup_builtin_font_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62354(ll_fz_lookup_option_enum_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62410(ll_fz_match_chapter_page_number_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62480(ll_fz_new_brotli_data_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62693(ll_fz_parse_search_options_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62707(ll_fz_pool_array_append_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62877(ll_fz_strsep_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62947(ll_pdf_annot_MK_BC_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63106(ll_pdf_dict_get_inheritable_string_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63262(ll_pdf_lookup_cmap_full_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63291(ll_pdf_lookup_substitute_font_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63305(ll_pdf_map_one_to_many_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:68099(DiagnosticCallbackPython)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_search_result_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzDocumentHandlerContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzInt2Heap_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzOptionEnums_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextPageBlockIterator_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStoryElementPosition_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfCycleList_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfLexbuf_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfVectorizeFilterOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfXref_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_decode_barcode_from_display_list2_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_noto_math_font_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_option_float_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_match_page_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_match_page_number_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_match_stext_page_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_open_image_decomp_stream_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_search_chapter_page_number_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_search_page_number_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_store_scavenge_external_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_annot_color_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_js_event_result_validate_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_load_to_unicode_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_lookup_page_loc_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_map_one_to_many_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_page_write_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method _codecs.register_error}
+        1    0.000    0.000    0.000    0.000 <frozen _collections_abc>:108(_check_methods)
+        1    0.000    0.000    0.000    0.000 __init__.py:2753(DeviceWrapper)
+        1    0.000    0.000    0.000    0.000 mupdf.py:2915(fz_compression_params)
+        1    0.000    0.000    0.000    0.000 __init__.py:84(InitializedState)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5195(pdf_rev_page_map)
+        1    0.000    0.000    0.000    0.000 mupdf.py:5475(pdf_mrange)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61373(FzErrorSystem)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61397(FzErrorArgument)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61457(FzErrorTrylater)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61844(ll_fz_decode_barcode_from_page2_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61900(ll_fz_deflate_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62084(ll_fz_grisu_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62298(ll_fz_lookup_noto_symbol1_font_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62340(ll_fz_lookup_option_boolean_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62424(ll_fz_match_display_list_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62438(ll_fz_match_page_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62522(ll_fz_new_deflated_data_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62961(ll_pdf_annot_MK_BG_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63034(ll_pdf_annot_interior_color_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63206(ll_pdf_js_execute_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63532(ll_pdf_start_throw_on_repair_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:63546(ll_pdf_to_string_outparams)
+        1    0.000    0.000    0.000    0.000 decoder.py:20(JSONDecodeError)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfHintPage_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_getopt_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_open_image_decomp_stream_from_buffer_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_page_presentation_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_undoredo_state_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 __future__.py:81(_Feature)
+        6    0.000    0.000    0.000    0.000 __init__.py:8526(_erase)
+        1    0.000    0.000    0.000    0.000 __init__.py:2720(Colorspace)
+        1    0.000    0.000    0.000    0.000 __init__.py:8177(DocumentWriter)
+       10    0.000    0.000    0.000    0.000 __init__.py:8759(__len__)
+        1    0.000    0.000    0.000    0.000 threading.py:306(__exit__)
+        1    0.000    0.000    0.000    0.000 _local.py:30(_PathParents)
+        1    0.000    0.000    0.000    0.000 _colorize.py:8(ANSIColors)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61718(ll_fz_chartorunen_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61970(ll_fz_error_callback_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62127(ll_fz_keep_imp16_aux_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62270(ll_fz_lookup_noto_math_font_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62326(ll_fz_lookup_option_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62536(ll_fz_new_deflated_data_from_buffer_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62580(ll_fz_new_draw_device_with_options_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62765(ll_fz_search_chapter_page_number_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62835(ll_fz_separation_equivalent_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.internal_set_error_classes}
+        1    0.000    0.000    0.000    0.000 __init__.py:177(FastLookup)
+        1    0.000    0.000    0.000    0.000 threading.py:1022(_set_native_id)
+        1    0.000    0.000    0.000    0.000 __init__.py:25295(gen_id)
+        1    0.000    0.000    0.000    0.000 threading.py:122(RLock)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61433(FzErrorFormat)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61469(FzErrorAbort)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61704(ll_fz_chartorune_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62807(ll_fz_search_page_number_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62863(ll_fz_store_scavenge_external_outparams)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62989(ll_pdf_annot_color_outparams)
+        2    0.000    0.000    0.000    0.000 {method 'keys' of 'mappingproxy' objects}
+        1    0.000    0.000    0.000    0.000 {method 'translate' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 <frozen abc>:146(update_abstractmethods)
+        2    0.000    0.000    0.000    0.000 inspect.py:534(isbuiltin)
+        1    0.000    0.000    0.000    0.000 traceback.py:94(_Sentinel)
+        1    0.000    0.000    0.000    0.000 tarfile.py:306(_LowLevelFile)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61385(FzErrorLibrary)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61481(FzErrorRepaired)
+        1    0.000    0.000    0.000    0.000 mupdf.py:62793(ll_fz_search_page_outparams)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_sanitize_filter_options_swigregister}
+        1    0.000    0.000    0.000    0.000 _weakrefset.py:17(__init__)
+        1    0.000    0.000    0.000    0.000 __init__.py:8915(IdentityMatrix)
+        1    0.000    0.000    0.000    0.000 threading.py:449(Semaphore)
+        1    0.000    0.000    0.000    0.000 threading.py:1265(_make_invoke_excepthook)
+        1    0.000    0.000    0.000    0.000 threading.py:581(Event)
+        1    0.000    0.000    0.000    0.000 __init__.py:23505(JM_new_output_fileptr_Output)
+        1    0.000    0.000    0.000    0.000 traceback.py:966(_ExceptionPrintContext)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61421(FzErrorUnsupported)
+        1    0.000    0.000    0.000    0.000 mupdf.py:67785(IteratorWrap)
+        3    0.000    0.000    0.000    0.000 {method 'to_bytes' of 'int' objects}
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.any}
+        1    0.000    0.000    0.000    0.000 __init__.py:9386(__init__)
+        1    0.000    0.000    0.000    0.000 tarfile.py:575(_StreamProxy)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61409(FzErrorLimit)
+        1    0.000    0.000    0.000    0.000 mupdf.py:61445(FzErrorSyntax)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzXml_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfPattern_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_lookup_substitute_font_outparams_swigregister}
+        5    0.000    0.000    0.000    0.000 {built-in method _sre.unicode_iscased}
+        2    0.000    0.000    0.000    0.000 {method 'insert' of 'list' objects}
+        5    0.000    0.000    0.000    0.000 {built-in method sys.getrecursionlimit}
+        1    0.000    0.000    0.000    0.000 __init__.py:332(__init__)
+        7    0.000    0.000    0.000    0.000 _local.py:298(root)
+        1    0.000    0.000    0.000    0.000 _local.py:839(PosixPath)
+        1    0.000    0.000    0.000    0.000 __init__.py:23460(JM_image_reporter_Filter)
+        1    0.000    0.000    0.000    0.000 __init__.py:678(LZMACompressor)
+        1    0.000    0.000    0.000    0.000 _build.py:1(<module>)
+        1    0.000    0.000    0.000    0.000 table.py:1498(CellGroup)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_new_svg_device_with_id_outparams_swigregister}
+        2    0.000    0.000    0.000    0.000 {built-in method _stat.S_ISDIR}
+        1    0.000    0.000    0.000    0.000 {method '__enter__' of '_thread.lock' objects}
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.globals}
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1014(is_package)
+        4    0.000    0.000    0.000    0.000 enum.py:1322(value)
+        1    0.000    0.000    0.000    0.000 dataclasses.py:646(<genexpr>)
+        1    0.000    0.000    0.000    0.000 __init__.py:802(_SharedFile)
+        1    0.000    0.000    0.000    0.000 __init__.py:2100(PyZipFile)
+        1    0.000    0.000    0.000    0.000 threading.py:536(BoundedSemaphore)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_search_page2_hit_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method _codecs.lookup_error}
+        3    0.000    0.000    0.000    0.000 {method 'values' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 _parser.py:294(seek)
+        1    0.000    0.000    0.000    0.000 __init__.py:331(_Globals)
+        1    0.000    0.000    0.000    0.000 tarfile.py:713(ExFileObject)
+        1    0.000    0.000    0.000    0.000 warnings.py:420(WarningMessage)
+        1    0.000    0.000    0.000    0.000 mupdf.py:68194(StoryPositionsCallback_python)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzColorspace_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfRedactOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfVmtx_swigregister}
+        4    0.000    0.000    0.000    0.000 {built-in method _sre.ascii_tolower}
+        1    0.000    0.000    0.000    0.000 {built-in method _thread._make_thread_handle}
+        1    0.000    0.000    0.000    0.000 {method 'remove' of 'set' objects}
+        2    0.000    0.000    0.000    0.000 {built-in method sys._getframemodulename}
+        1    0.000    0.000    0.000    0.000 dataclasses.py:412(<genexpr>)
+        1    0.000    0.000    0.000    0.000 reprlib.py:9(recursive_repr)
+        1    0.000    0.000    0.000    0.000 dataclasses.py:879(_hash_set_none)
+        5    0.000    0.000    0.000    0.000 inspect.py:3070(parameters)
+        1    0.000    0.000    0.000    0.000 __init__.py:8941(linkDest)
+        1    0.000    0.000    0.000    0.000 _abc.py:48(UnsupportedOperation)
+        1    0.000    0.000    0.000    0.000 warnings.py:207(_OptionError)
+        1    0.000    0.000    0.000    0.000 _local.py:462(PurePosixPath)
+        1    0.000    0.000    0.000    0.000 shutil.py:77(ExecError)
+        1    0.000    0.000    0.000    0.000 __init__.py:842(_Tellable)
+        1    0.000    0.000    0.000    0.000 threading.py:1318(Timer)
+        1    0.000    0.000    0.000    0.000 threading.py:1348(_MainThread)
+        1    0.000    0.000    0.000    0.000 mupdf.py:40(_swig_setattr_nondynamic_class_variable)
+        1    0.000    0.000    0.000    0.000 __init__.py:25654(FitzDeprecation)
+        6    0.000    0.000    0.000    0.000 __init__.py:14655(__len__)
+        1    0.000    0.000    0.000    0.000 tarfile.py:729(AbsolutePathError)
+        1    0.000    0.000    0.000    0.000 table.py:332(UnsetFloat)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_layout_block_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_document_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_redact_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzHashTable_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzOption_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPage_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzSearchMatch_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzWriteStoryPosition_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzWriteStoryPositions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfObjectLabels_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfOcgDescriptor_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfPkcs7DistinguishedName_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfRecolorOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfWriteOptions_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorLimit_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_apply_search_options_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_buffer_storage_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_drop_imp16_aux_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_keep_imp16_aux_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_cjk_font_by_language_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_noto_symbol2_font_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_option_boolean_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_pool_array_append_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_zugferd_profile_outparams_swigregister}
+        4    0.000    0.000    0.000    0.000 {built-in method _sre.ascii_iscased}
+        1    0.000    0.000    0.000    0.000 {built-in method atexit.register}
+        1    0.000    0.000    0.000    0.000 {method 'acquire' of '_thread.lock' objects}
+        2    0.000    0.000    0.000    0.000 {method 'get' of 'mappingproxy' objects}
+        3    0.000    0.000    0.000    0.000 {method 'find' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 {method 'removeprefix' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 __init__.py:8476(Graftmap)
+        1    0.000    0.000    0.000    0.000 _local.py:851(WindowsPath)
+        1    0.000    0.000    0.000    0.000 threading.py:1395(_DummyThread)
+        1    0.000    0.000    0.000    0.000 threading.py:1366(_DeleteDummyThreadOnDel)
+        1    0.000    0.000    0.000    0.000 <string>:1(<module>)
+        1    0.000    0.000    0.000    0.000 __init__.py:17738(FileDataError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:269(TarError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:746(AbsoluteLinkError)
+        1    0.000    0.000    0.000    0.000 table.py:1513(TableHeader)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_sha512_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_hyph_trie_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_compression_params_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.fz_svg_device_options_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_xrange_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.pdf_vmtx_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzDocument_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzHyphContext_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzMatrix_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzOverprint_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzPoint_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzSearchResult_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextGridDivider_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextGridInfo_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfColorspaceResourceKey_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfLexbufLarge_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfUnsavedSig_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzErrorFormat_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_error_callback_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_getopt_long_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_keep_imp_aux_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_keep_imp_locked_aux_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_noto_font_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_lookup_option_integer_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_new_deflated_data_from_buffer_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_search_display_list_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_search_stext_page_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_strtof_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_annot_MK_BG_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_array_get_string_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_field_event_validate_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_lookup_cmap_full_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_parse_default_appearance_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_to_string_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 shutil.py:67(Error)
+        1    0.000    0.000    0.000    0.000 shutil.py:70(SameFileError)
+        1    0.000    0.000    0.000    0.000 extra.py:40(_swig_setattr_nondynamic_class_variable)
+        1    0.000    0.000    0.000    0.000 tarfile.py:272(ExtractError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:741(SpecialFileError)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzStextLine_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.FzXmlDoc_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfCsi_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfHintShared_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfHmtx_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.PdfLayerConfigUi_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_new_buffer_from_flattened_stext_page_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_resolve_link_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_fz_search_page_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_dict_get_inheritable_string_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_dict_get_put_drop_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_print_encrypted_obj_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {method 'items' of 'mappingproxy' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.iter}
+        2    0.000    0.000    0.000    0.000 __init__.py:46(_make_output)
+        1    0.000    0.000    0.000    0.000 dataclasses.py:429(__init__)
+        1    0.000    0.000    0.000    0.000 _local.py:472(PureWindowsPath)
+        1    0.000    0.000    0.000    0.000 __init__.py:43(LargeZipFile)
+        1    0.000    0.000    0.000    0.000 __init__.py:701(LZMADecompressor)
+        1    0.000    0.000    0.000    0.000 __init__.py:17742(FileNotFoundError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:751(LinkOutsideDestinationError)
+        1    0.000    0.000    0.000    0.000 warnings.py:212(_processoptions)
+        1    0.000    0.000    0.000    0.000 table.py:1509(TableRow)
+        1    0.000    0.000    0.000    0.000 {built-in method pymupdf._mupdf.ll_pdf_annot_line_ending_styles_outparams_swigregister}
+        1    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.lock' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method _thread._get_main_thread_ident}
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.vars}
+        1    0.000    0.000    0.000    0.000 dataclasses.py:351(__init__)
+        1    0.000    0.000    0.000    0.000 shutil.py:73(SpecialFileError)
+        1    0.000    0.000    0.000    0.000 shutil.py:80(ReadError)
+        1    0.000    0.000    0.000    0.000 shutil.py:83(RegistryError)
+        1    0.000    0.000    0.000    0.000 shutil.py:87(_GiveupOnFastCopy)
+        1    0.000    0.000    0.000    0.000 __init__.py:39(BadZipFile)
+        1    0.000    0.000    0.000    0.000 threading.py:837(BrokenBarrierError)
+        1    0.000    0.000    0.000    0.000 __init__.py:17746(EmptyFileError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:275(ReadError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:278(CompressionError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:281(StreamError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:284(HeaderError)
+        1    0.000    0.000    0.000    0.000 {built-in method _thread.get_native_id}
+        1    0.000    0.000    0.000    0.000 {method 'keys' of 'dict' objects}
+        2    0.000    0.000    0.000    0.000 inspect.py:3074(return_annotation)
+        1    0.000    0.000    0.000    0.000 tarfile.py:726(FilterError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:287(EmptyHeaderError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:290(TruncatedHeaderError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:293(EOFHeaderError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:296(InvalidHeaderError)
+        1    0.000    0.000    0.000    0.000 tarfile.py:299(SubsequentHeaderError)
+        1    0.000    0.000    0.000    0.000 {method '__init_subclass__' of 'object' objects}
+        1    0.000    0.000    0.000    0.000 __init__.py:2872(__enter__)
+
+

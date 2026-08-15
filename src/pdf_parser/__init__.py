@@ -1,2 +1,2 @@
-from .text import TextExtractor
-from .clean import Clean
+from .text import extract_pdf
+from .clean import clean_text
