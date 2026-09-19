@@ -3,6 +3,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# Python egg metadata
+*.egg-info/
+.eggs/
+
 # Common testing and tooling caches
 .pytest_cache/
 .mypy_cache/
@@ -21,6 +25,7 @@ data/raw_papers/
 data/raw_json/
 data/processed/
 data/chunks/
+data/cprofile/
 
 # Virtual environments
 .venv/

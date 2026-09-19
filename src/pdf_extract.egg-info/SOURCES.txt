@@ -1,9 +1,0 @@
-README.md
-pyproject.toml
-src/pdf_extract.egg-info/PKG-INFO
-src/pdf_extract.egg-info/SOURCES.txt
-src/pdf_extract.egg-info/dependency_links.txt
-src/pdf_extract.egg-info/top_level.txt
-src/pdf_parser/__init__.py
-src/pdf_parser/clean.py
-src/pdf_parser/text.py

@@ -11,12 +11,6 @@ def get_input_file():
 def get_output_file():
     filename = input('output file name: ').strip()
     return path.splitext(filename)[0] + ".json"
-    #return Path("data/raw_json") / f"{filename}.json"
-    
-def exclude_limits():
-    upper_limit = int(input('upper y limit: '))
-    lower_limit = int(input('lower y limit: '))
-    return upper_limit, lower_limit
 
 def save_json(data, out_file, raw_paper_file_path=None):
     out_file.parent.mkdir(parents=True, exist_ok=True)
@@ -28,17 +22,14 @@ def save_json(data, out_file, raw_paper_file_path=None):
 def main():
     # raw_paper_file_path = get_input_file()
     # out_filename = get_output_file()
-
-    # upper_limit, lower_limit = exclude_limits()
     
-    raw_paper_file_path = r"C:\Users\User\Documents\Python\pdf_extract\data\raw_papers\Anchor\evtrack-transparent-reporting-and-centralizing-knowledge-in-extr-2017.pdf"
-    out_filename = "dict_test6.json"
-    upper_limit, lower_limit = 0, 0
+    raw_paper_file_path = Path.cwd() / r"data\raw_papers\Anchor\evtrack-transparent-reporting-and-centralizing-knowledge-in-extr-2017.pdf"
+    out_filename = "dict_test7.json"
 
     raw_data = extract_pdf(Path(raw_paper_file_path))
     save_json(raw_data, Path("data/raw_json/") / out_filename, raw_paper_file_path)
 
-    clean_data = clean_text(raw_data, upper_limit, lower_limit)
+    clean_data = clean_text(raw_data)
     save_json(clean_data, Path("data/processed") / out_filename, raw_paper_file_path)
 
 if __name__ == "__main__":
