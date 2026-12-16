@@ -2,9 +2,12 @@ import pymupdf
 from pathlib import Path
 
 
-def extract_pdf(pdf_path:Path) -> dict:
+def extract_pdf(pdf_path:Path, layout=False, textfallback=False) -> dict:
+
+    pymupdf._layout_enabled = layout
+
     with pymupdf.open(pdf_path) as doc:
-        content = _extract_content(doc)
+        content = _extract_content(doc, textfallback)
         return {
             "filename": pdf_path.name,
             "page_count": len(doc),
@@ -12,16 +15,19 @@ def extract_pdf(pdf_path:Path) -> dict:
             "content": content
         }
 
-def _extract_content(doc) -> list:
+def _extract_content(doc, textfallback=False) -> list:
     content: list = []
 
     for page_number, page in enumerate(doc, start=1):
-        textpage = page.get_textpage()
 
-        page_data = page.get_text("dict", sort=True, textpage=textpage)
-        dict_blocks = page_data.get("blocks", [])
+        page_data = page.get_text("dict", sort=True)
+        dict_blocks = [
+            block
+            for block in page_data.get("blocks", [])
+            if block["type"] == 0
+        ]
 
-        tables = _extract_tables(page)
+        tables = _extract_tables(page, textfallback)
         tables_rect = [
             (table, pymupdf.Rect(table["bbox"]))
             for table in tables
@@ -57,12 +63,12 @@ def _extract_content(doc) -> list:
     return content
 
 # Extract Tables
-def _extract_tables(page):
+def _extract_tables(page, textfallback=False):
     tables = page.find_tables(strategy="lines")
-    
-    # if not tables or len(tables.tables) == 0:
-    #     tables = page.find_tables(strategy="text")
-    
+
+    if textfallback and not tables.tables:
+        tables = page.find_tables(strategy="text")
+
     if not tables.tables:
         return []
 
@@ -79,7 +85,7 @@ def _extract_links(page):
     links = []
     for link in page.get_links():
         bbox = list(link["from"])
-    
+
         if link.get("uri"):
             links.append({
                 "type": "external",
