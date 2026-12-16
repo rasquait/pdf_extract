@@ -38,10 +38,12 @@ If you're not sure you're in the right place, `dir` (Windows) or `ls` (Mac/Linux
 ```
 uv run main.py data/raw_papers/sample.pdf [-outfile name.json] [-layout] [-textfallback] [-excludeprocess]
 ```
-- outfile: Output JSON file name. Default: <file>.json
-- layout: Use PyMuPDF built-in AI layout to detect tables (slower). Default: False
-- textfallback: Redetects pages with text strategy when no tables are found with lines strategy (slower). Default: False
-- excludeprocess: Excludes saving raw-json file (verbose). Default: False
+| Argument | Description | Default |
+| :--- | :--- | :--- |
+| outfile | Output JSON file name | `<file>.json` |
+| layout | Use PyMuPDF built-in AI layout to detect tables (slower) | `False` |
+| textfallback | Redetects pages with text strategy when no tables are found with lines strategy (slower) | `False` |
+| excludeprocess | Excludes saving raw-json file (verbose) | `False` |
 
 run `uv run main.py -h` for more info
 
