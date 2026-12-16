@@ -1,6 +1,6 @@
 from pdf_parser import extract_pdf, clean_text
 from pathlib import Path
-import orjson
+import json
 import argparse
 
 
@@ -16,8 +16,8 @@ args.outfile = args.outfile or f"{Path(args.input).stem}.json"
 
 def save_json(data, out_file, raw_paper_file_path=None):
     out_file.parent.mkdir(parents=True, exist_ok=True)
-    with open(out_file, "wb") as f:
-        f.write(orjson.dumps(data, option=orjson.OPT_APPEND_NEWLINE | orjson.OPT_INDENT_2))
+    with open(out_file, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
     if raw_paper_file_path is not None:
         print(f"Loaded file: {raw_paper_file_path}\nSaved to: {out_file.resolve()}\n")
 
