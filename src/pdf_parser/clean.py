@@ -3,6 +3,7 @@ from bisect import bisect_left
 
 
 DEFAULT_BODY_FONT_SIZE = 10
+BODY_FONT_SIZE_MARGIN = 1.5
 LINK_BBOX_TOLERANCE = 2
 UPPER_LIMIT, LOWER_LIMIT = 0, 0
 MIN_TEXT_LENGTH = 2
@@ -81,7 +82,7 @@ def clean_text(raw_json: dict):
     
     content = raw_json["content"]
 
-    body_size = _get_body_size(content) + 1.5 # 1.5 margin
+    body_size = _get_body_size(content) + BODY_FONT_SIZE_MARGIN
 
     for page_data in content:
         page_no = page_data["page"]
