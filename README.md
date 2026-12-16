@@ -5,7 +5,7 @@ A Python pipeline using PyMuPDF for extracting and structuring information from 
 ## Description
 
 Process PDF files into JSON files which can be used to be uploaded to an LLM.
-- Uses each block's position on the page to order text and to match it with tables and links. The processed output keeps page numbers and reading order, but not coordinates.
+Uses each block's position on the page to order text and to match it with tables and links. The processed output keeps page numbers and reading order, but not coordinates.
 Texts are preserved as headers, paragraphs, or tables and have their hyperlinks preserved.
 - images are not preserved
 
@@ -14,8 +14,6 @@ Texts are preserved as headers, paragraphs, or tables and have their hyperlinks 
 ### Prerequisites
 - Python 3.13 or later
 - [UV](https://docs.astral.sh/uv/) - An extremely fast Python package and project manager, written in Rust.
-
-If you're not sure you're in the right place, `dir` (Windows) or `ls` (Mac/Linux) should show `pyproject.toml` and `src/`.
 
 ### Download GitHub repo
 
@@ -28,6 +26,7 @@ cd pdf_extract
 uv sync
 ```
 UV reads from `pyproject.toml`
+If you're not sure you're in the right place, `dir` (Windows) or `ls` (Mac/Linux) should show `pyproject.toml` and `src/`.
 
 ## Key Dependencies
 
