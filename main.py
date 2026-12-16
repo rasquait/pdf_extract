@@ -15,14 +15,14 @@ parser.add_argument("-noraw", action="store_true", help="Excludes saving raw-jso
 args = parser.parse_args()
 args.outfile = args.outfile or f"{Path(args.input).stem}.json"
 
-def save_json(data, out_file, raw_paper_file_path=None, override=False):
-    if override: return
+def save_json(data, out_file, input_file=None, skip_bool=False):
+    if skip_bool: return
 
     out_file.parent.mkdir(parents=True, exist_ok=True)
     with open(out_file, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
-    if raw_paper_file_path is not None:
-        print(f"Loaded file: {raw_paper_file_path}\nSaved to: {out_file.resolve()}\n")
+    if input_file is not None:
+        print(f"Loaded file: {input_file}\nSaved to: {out_file.resolve()}\n")
 
 def main():
     raw_data = extract_pdf(Path(args.input), args.layout, args.textfallback)
