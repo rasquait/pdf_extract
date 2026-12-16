@@ -7,7 +7,6 @@ A Python pipeline using PyMuPDF for extracting and structuring information from 
 Process PDF files into JSON files which can be used to be uploaded to an LLM.
 Uses each block's position on the page to order text and to match it with tables and links. The processed output keeps page numbers and reading order, but not coordinates.
 Texts are preserved as headers, paragraphs, or tables and have their hyperlinks preserved.
-- images are not preserved
 
 ## Installation
 
