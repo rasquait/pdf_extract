@@ -1,35 +1,17 @@
 # Python cache and bytecode
 __pycache__/
-*.py[cod]
-*$py.class
 
 # Python egg metadata
 *.egg-info/
 .eggs/
 
-# Common testing and tooling caches
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# VS Code settings and workspace data
-.vscode/
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-*.code-workspace
-
 # Generated data
-data/raw_papers/
-data/raw_json/
 data/processed/
-data/chunks/
-data/cprofile/
+data/raw_json/
+data/raw_papers/*/
 
 # Virtual environments
 .venv/
-venv/
 
 # OS
 .DS_Store
