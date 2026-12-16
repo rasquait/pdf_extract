@@ -39,7 +39,7 @@ If you're not sure you're in the right place, `dir` (Windows) or `ls` (Mac/Linux
 uv run main.py data/raw_papers/sample.pdf [-outfile name.json] [-layout] [-textfallback] [-excludeprocess]
 ```
 | Argument | Description | Default |
-| :--- | :--- | :--- |
+| :--- | :--- | :---: |
 | outfile | Output JSON file name | `<file>.json` |
 | layout | Use PyMuPDF built-in AI layout to detect tables (slower) | `False` |
 | textfallback | Redetects pages with text strategy when no tables are found with lines strategy (slower) | `False` |
