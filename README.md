@@ -32,7 +32,6 @@ If you're not sure you're in the right place, `dir` (Windows) or `ls` (Mac/Linux
 
 | Package | Role in project |
 | :--- | :--- |
-| orjson | High-speed Rust-based JSON serializer/deserializer (zero Python dependencies) - Makes JSON file creations faster |
 | pymupdf | Fast Python library built on the MuPDF C engine for extracting text, tables, and images. |
 
 ## Usage
