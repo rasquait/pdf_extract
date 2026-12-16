@@ -35,7 +35,7 @@ def _apply_hyperlinks_to_span(span_text, span_bbox, page_links, link_y, toleranc
             and sy1 <= ly1 + tolerance
         )
         if is_inside_link:
-            if "uri" in link: # External link
+            if "uri" in link and link["uri"].lower().startswith(("http://", "https://", "mailto:")): # External link
                 return f"[{span_text.strip()}]({link['uri']})"
             if "target_page" in link: # Internal document reference
                 return f"[{span_text.strip()}](page_{link['target_page']})"
